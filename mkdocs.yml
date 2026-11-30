@@ -1,16 +1,15 @@
 # -----------------
 # Метаданные сайта
 # -----------------
-site_name: 'Общие цели'
-site_description: 'Что мне делать? :-) Текст в концепции «Общие Цели»'
+site_name: 'HOS — Happiness Operating System'
+site_description: 'База знаний HOS, изложенная по логике Текста «Что мне делать?»'
 site_url: https://text.sharedgoals.ru/
-site_author: Serge Polyakov
-copyright: Shared Goals, 2020-....
+site_author: HOS
+copyright: HOS, 2026
 
 # Интеграция с репозиторием (кнопки Edit/View).
-# NOTE: намеренно закреплено за названием default branch.
-repo_url: https://github.com/bongiozzo/whattodo
-repo_name: bongiozzo/whattodo
+repo_url: https://github.com/Andreevvs/HOS_whattodo
+repo_name: Andreevvs/HOS_whattodo
 edit_uri: blob/master/text/
 
 # -----------------
@@ -48,7 +47,6 @@ nav:
     - p2-200-text.md
     - p2-999-death.md
   - 'ИИшная':
-    - 'Shared Goals PRD': 'https://github.com/shared-goals/prd'
     - p2-121-dialog.md
     - p3-summary.md
   - p3-references.md

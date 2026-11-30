@@ -1,476 +1,227 @@
 ---
 comments: true
-created: 18.06.2023
-published: 22.10.2023
-description: Наш Текст — это сборка смыслов, взятых из книг и успешно применяемых на практике.
-search:
-  exclude: true
+created: 30.11.2026
+published: 30.11.2026
+description: Как устроена база HOS, где искать заметку по понятию, чем источник отличается от канона и на какие публикации опирается модель.
 ---
 
-# Книги как фундамент
+# Источники и карта канона
 
-В тексте были использованы упоминания и выдержки из книг, которые особенно запомнились или были прочитаны во время написания:
+## Назначение главы {#p3_references_purpose}
 
-- Много счастья без занудства: [Моменты счастья](books/dubas-momenty-schastya.md)
-- Про Счастье и Цифру: [Модель количественной оценки уровня счастья](books/andreev-model-kolichestvennoy-otsenki-urovnya-schastya.md)
-- Про человеческий капитал: [Стратегическая психология глобализации. Психология человеческого капитала](books/yurev-strategicheskaya-psikhologiya-globalizatsii.md)
-- В поисках ключей от Счастья: [Перед восходом солнца](books/zoshchenko-pered-voskhodom-solntsa.md)
-- Важность ответа на вопрос о Смысле Жизни: [Сказать жизни «Да»: психолог в концлагере](books/frankl-skazat-zhizni-da.md)
-- Ликбез по антропологии: [Sapiens. Краткая история человечества Харари Юваль Ной](books/kharari-sapiens-kratkaya-istoriya-chelovechestva-kharari-yuval-noy.md)
-- Ликбез по русской литературе и истории: [Родная речь. Уроки изящной словесности](books/vayl-rodnaya-rech.md)
-- Литература как отражение общественного настроя эпохи: [Знакомьтесь, литература! От античности до Шекспира](books/obraztsov-znakomtes-literatura.md)
-- Примеры рассуждений о важных вопросах вместе с детьми: [Понятная философия с Петером Экбергом и Свеном Нурдквистом](books/ekberg-ponyatnaya-filosofiya-s-peterom-ekbergom-i-svenom-nurdkvistom.md)
-- Практическое пособие рассуждений о важном вместе с детьми: [Что делать если… 2. Продолжение полюбившейся и очень полезной книги](books/petranovskaya-chto-delat-esli-2.md)
-- Книга, запустившая размышления о Боге: [Мастер и Маргарита](books/bulgakov-master-i-margarita.md)
-- Перечитывание Булгакова вместе с Григорьевым: [Ветер Радости. Три дня в лунном свете](books/grigorev-veter-radosti.md)
-- Гениальный формат рассуждений о важном: [Письма Баламута](books/lyuis-pisma-balamuta.md)
-- Бытовые истории и мысли о православии: ["Несвятые святые" и другие рассказы](books/tikhon-nesvyatye-svyatye-i-drugie-rasskazy.md)
-- Практическая книга о молитве: [Не могу, Господи, жить без Тебя! Книга о молитве](books/surozhskiy-ne-mogu-gospodi-zhit-bez-tebya.md)
-- Художественно про центричность — Бог или Я: [Лавр](books/vodolazkin-lavr.md)
-- Сохранить себя...: [Чагин](books/vodolazkin-chagin.md)
-- Анализ чувства Любви: [Искусство любить](books/fromm-iskusstvo-lyubit.md)
-- Разные способы проявления Любви: [Пять языков любви](books/chepmen-pyat-yazykov-lyubvi.md)
-- Про следование своему Призванию: [Театр отчаяния. Отчаянный театр](books/grishkovets-teatr-otchayaniya.md)
-- Про поиск Веры: [Итальянские маршруты Андрея Тарковского](books/naumov-italyanskie-marshruty-andreya-tarkovskogo.md)
-- Про следование Призванию с точки зрения психолога: [Поток. Психология оптимального переживания](books/chiksentmikhayi-potok-psikhologiya-optimalnogo-perezhivaniya.md)
-- Про экономику и Россию: [Русская модель управления](books/prokhorov-russkaya-model-upravleniya.md)
-- История церкви на основе фактов: [Лекции по истории древней церкви. В 4 томах. Том 1-2](books/bolotov-lektsii-po-istorii-drevney-tserkvi.md)
-- Про ситуацию и перспективы Запада: [Поражение Запада](books/todd-porazhenie-zapada.md)
-- База целеполагания и личностного роста: [Семь навыков высокоэффективных людей](books/kovi-sem-navykov-vysokoeffektivnykh-lyudey.md)
-- Практическая инструкция к изменению мира: [От нуля к единице. Как создать стартап, который изменит будущее](books/til-ot-nulya-k-edinitse.md)
-- Фокусировка и цифра в управлении: [Цель. Процесс непрерывного улучшения](books/goldratt-tsel-protsess-nepreryvnogo-uluchsheniya.md)
-- Цифра в управлении ИТ бизнеса: [Измеряйте самое важное. Как Google, Intel и другие компании добиваются роста с помощью OKR](books/dorr-izmeryayte-samoe-vazhnoe.md)
-- Важность и красота момента: [Сила Настоящего. Руководство к духовному пробуждению](books/tolle-sila-nastoyashchego.md)
-- Формирование образа будущего с Роботами: [Лунная пыль. Я, робот. Стальные пещеры](books/lunnaya-pyl.md)
-- Перспективы развития Искусственного Интеллекта: [Искусственный интеллект. Возможные пути, опасности и стратегии](books/bostrom-iskusstvennyy-intellekt.md)
-- Про будущее технологий и образования: [Сила франчайзинга. Как компания РОББО построила топовую международную EdTech-франшизу](books/frolov-sila-franchayzinga.md)
-- О нарко-зависимостях и их причинах: [Занимательная наркология](books/makarevich-zanimatelnaya-narkologiya.md)
-- О поведенческих зависимостях: [Не оторваться! Почему наш мозг любит всё новое и так ли это хорошо в эпоху интернета](books/alter-ne-otorvatsya.md)
-- Про экономику всего, но что дальше?: [Экономика всего. Институты и общество: жизнь по правилам и без](books/auzan-ekonomika-vsego-instituty-i-obshchestvo-zhizn-po-pravilam-i-bez.md)
+HOS существует не как один текст, а как база знаний: набор заметок с разным статусом, разной степенью проверенности и разным происхождением.
 
-/// details | Читаю (1)
-- [Евгений Водолазкин — Последнее дело майора Чистова](books/vodolazkin-poslednee-delo-mayora-chistova.md)
-///
+Поэтому читателю нужны две вещи, которых не даёт ни одна отдельная глава: карта базы — что где лежит — и правило различения между первичным материалом и действующей формулировкой модели.
 
-/// details | Хочу прочитать (44)
-- [Наринэ Абгарян — Люди, которые всегда со мной](books/abgaryan-lyudi-kotorye-vsegda-so-mnoy.md)
-- [Алесь Адамович, Даниил Гранин — Блокадная книга](books/adamovich-blokadnaya-kniga.md)
-- [Василий Аксёнов — Московская сага. В 3 книгах. Книга 1. Поколение зимы](books/aksenov-moskovskaya-saga.md)
-- [Аристотель — Политика](books/aristotel-politika.md)
-- [Айзек Азимов — Академия](books/azimov-akademiya.md)
-- [Ричард Бах — Чайка Джонатан Ливингстон](books/bakh-chayka-dzhonatan-livingston.md)
-- [Иван Бунин — Окаянные дни](books/bunin-okayannye-dni.md)
-- [Ричард Докинз — Бог как иллюзия](books/dokinz-bog-kak-illyuziya.md)
-- [Нодар Думбадзе — Избранная проза: Я, бабушка, Илико и Илларион. Рассказы](books/dumbadze-izbrannaya-proza.md)
-- [Джеймс Джойс — Улисс](books/dzhoys-uliss.md)
-- [Виктор Ефимов — Курс эпохи Водолея. Апокалипсис или преображение](books/efimov-kurs-epokhi-vodoleya.md)
-- [Эдит Ева Эгер, Швалль-Вейганд Э. — Выбор. О свободе и внутренней силе человека](books/eger-vybor-o-svobode-i-vnutrenney-sile-cheloveka.md)
-- [Мирча Элиаде — История веры и религиозных идей: от каменного века до элевсинских мистерий](books/eliade-istoriya-very-i-religioznykh-idey.md)
-- [Мирча Элиаде — Священное и мирское](books/eliade-svyashchennoe-i-mirskoe.md)
-- [Герман Гессе — Игра в бисер](books/gesse-igra-v-biser.md)
-- [Анатолий Иванов — Вечный зов](books/ivanov-vechnyy-zov.md)
-- [Даниэль Канеман — Думай медленно... Решай быстро](books/kaneman-dumay-medlenno.md)
-- [Валерий Керов — Се человек и дело его...](books/kerov-se-chelovek-i-delo-ego.md)
-- [Михаил Хазин, Сергей Щеглов — Лестница в небо. Диалоги о власти, карьере и мировой элите](books/khazin-lestnitsa-v-nebo.md)
-- [Рид Хоффман, Крис Йе — Блиц-масштабирование. Как создать крупный бизнес со скоростью света](books/khoffman-blitsmasshtabirovanie-kak-sozdat-krupnyy-biznes-so-skorostyu-sveta.md)
-- [Артур Кларк — Конец детства](books/klark-konets-detstva.md)
-- [Дуглас Коупленд — Рабы Microsoft](books/kouplend-raby-microsoft.md)
-- [Юрий Козлов — Новый вор](books/kozlov-novyy-vor.md)
-- [Максим Кронгауз — Русский язык на грани нервного срыва](books/krongauz-russkiy-yazyk-na-grani-nervnogo-sryva.md)
-- [Марио Варгас Льоса — Похвальное слово мачехе](books/losa-pokhvalnoe-slovo-machekhe.md)
-- [Андрей Максимов — Психофилософия 2.0. Книга для тех, кто устал бояться](books/maksimov-psikhofilosofiya-2-0-kniga-dlya-tekh-kto-ustal-boyatsya.md)
-- [Владимир Меньшов — Владимир Меньшов: Судьба протягивает руку](books/menshov-vladimir-menshov.md)
-- [Лира Муховицкая — Морозовы. Династия меценатов](books/mukhovitskaya-morozovy-dinastiya-metsenatov.md)
-- [Осипов А. — Путь разума в поисках истины](books/osipov-put-razuma-v-poiskakh-istiny.md)
-- [Виктор Пелевин — Затворник и Шестипалый](books/pelevin-zatvornik-i-shestipalyy.md)
-- [Валентин Пикуль — Мальчики с бантиками](books/pikul-malchiki-s-bantikami.md)
-- [Дэниел Пинк — Драйв. Что на самом деле нас мотивирует](books/pink-drayv-chto-na-samom-dele-nas-motiviruet.md)
-- [Владимир Плунгян — Почему языки такие разные](books/plungyan-pochemu-yazyki-takie-raznye.md)
-- [Алексей Поляринов — Ночная смена](books/polyarinov-nochnaya-smena.md)
-- [Грегори Дэвид Робертс — Шантарам](books/roberts-shantaram.md)
-- [Анатолий Рыбаков — Тяжелый песок](books/rybakov-tyazhelyy-pesok.md)
-- [Роберт Шекли — Четыре стихии](books/shekli-chetyre-stikhii.md)
-- [Петр Столыпин — Нам нужна Великая Россия](books/stolypin-nam-nuzhna-velikaya-rossiya.md)
-- [Борис Васильев — А зори здесь тихие...](books/vasilev-a-zori-zdes-tikhie.md)
-- [Леон Виндшайд — Что делает нас людьми. Как понимать свои эмоции и принимать их](books/vindshayd-chto-delaet-nas-lyudmi.md)
-- [Леонид Выскочков — Николай I](books/vyskochkov-nikolay-i.md)
-- [Гузель Яхина — Зулейха открывает глаза](books/yakhina-zuleykha-otkryvaet-glaza.md)
-- [Ирвин Ялом — Экзистенциальная психотерапия](books/yalom-ekzistentsialnaya-psikhoterapiya.md)
-- [Евгений Александрович Жуков — Бросающий камушки](books/zhukov-brosayushchiy-kamushki.md)
-///
+## Три слоя базы {#p3_references_layers}
 
-/// details | Прочтённые (299)
-- [Кобо Абэ — Четвертый ледниковый период](books/abe-chetvertyy-lednikovyy-period.md)
-- [Наринэ Абгарян — Манюня пишет фантастичЫскЫй роман](books/abgaryan-manyunya-pishet-fantastichyskyy-roman.md)
-- [Фрэнк Уильям Абигнейл, Стэн Реддинг — Поймай меня, если сможешь. Реальная история самого неуловимого мошенника за всю историю преступлений](books/abigneyl-poymay-menya-esli-smozhesh.md)
-- [Борис Акунин — Алмазная колесница](books/akunin-almaznaya-kolesnitsa.md)
-- [Борис Акунин — Аристономия](books/akunin-aristonomiya.md)
-- [Борис Акунин — Азазель](books/akunin-azazel.md)
-- [Борис Акунин — Черный город](books/akunin-chernyy-gorod.md)
-- [Борис Акунин — Кладбищенские истории](books/akunin-kladbishchenskie-istorii.md)
-- [Борис Акунин — Огненный перст](books/akunin-ognennyy-perst.md)
-- [Борис Акунин — Смерть на брудершафт. Младенец и черт](books/akunin-smert-na-brudershaft.md)
-- [Борис Акунин — Турецкий гамбит](books/akunin-turetskiy-gambit.md)
-- [Архангельский Глеб Алексеевич — Тайм-драйв: Как успевать жить и работать](books/alekseevich-taymdrayv-kak-uspevat-zhit-i-rabotat.md)
-- [Вера Алентова — Всё не случайно](books/alentova-vse-ne-sluchayno.md)
-- [Адам Алтер — Не оторваться! Почему наш мозг любит всё новое и так ли это хорошо в эпоху интернета](books/alter-ne-otorvatsya.md)
-- [Владимир Андреев — Модель количественной оценки уровня счастья](books/andreev-model-kolichestvennoy-otsenki-urovnya-schastya.md)
-- [Александр Аузан — Экономика всего. Институты и общество: жизнь по правилам и без](books/auzan-ekonomika-vsego-instituty-i-obshchestvo-zhizn-po-pravilam-i-bez.md)
-- [Крис Айрс, Оззи Осборн — Я - Оззи. Всё, что мне удалось вспомнить](books/ayrs-ya-ozzi-vse-chto-mne-udalos-vspomnit.md)
-- [Айзек Азимов — Стальные пещеры](books/azimov-stalnye-peshchery.md)
-- [Айзек Азимов — Я, робот](books/azimov-ya-robot.md)
-- [Георгий Бабат — Дорога](books/babat-doroga.md)
-- [Джулиан Барнс — Шум времени](books/barns-shum-vremeni.md)
-- [Павел Басинский — Лев Толстой: Бегство из рая](books/basinskiy-lev-tolstoy-begstvo-iz-raya.md)
-- [Павел Басинский — Лев Толстой. Свободный человек](books/basinskiy-lev-tolstoy-svobodnyy-chelovek.md)
-- [Павел Басинский — Святой против Льва. Иоанн Кронштадтский и Лев Толстой. История одной вражды](books/basinskiy-svyatoy-protiv-lva.md)
-- [Павел Бажов — Каменный цветок](books/bazhov-kamennyy-tsvetok.md)
-- [Виталий Бианки — Лесная газета](books/bianki-lesnaya-gazeta.md)
-- [Мария Бок — П. А. Столыпин. Воспоминания о моем отце. 1884-1911](books/bok-p-a-stolypin-vospominaniya-o-moem-ottse.md)
-- [Василий Болотов — Лекции по истории древней церкви. В 4 томах. Том 1-2](books/bolotov-lektsii-po-istorii-drevney-tserkvi.md)
-- [Акунин Борис — Не прощаюсь](books/boris-ne-proshchayus.md)
-- [Ник Бостром — Искусственный интеллект. Возможные пути, опасности и стратегии](books/bostrom-iskusstvennyy-intellekt.md)
-- [Дэн Браун — Ангелы и демоны](books/braun-angely-i-demony.md)
-- [Дэн Браун — Код да Винчи](books/braun-kod-da-vinchi.md)
-- [Дэн Браун — Цифровая крепость](books/braun-tsifrovaya-krepost.md)
-- [Михаил Булгаков — Мастер и Маргарита](books/bulgakov-master-i-margarita.md)
-- [Михаил Булгаков — Морфий](books/bulgakov-morfiy.md)
-- [М. А. Булгаков — Полотенце с петухом](books/bulgakov-polotentse-s-petukhom.md)
-- [Михаил Булгаков — Собачье сердце](books/bulgakov-sobache-serdtse.md)
-- [Кир Булычёв — Девочка с Земли](books/bulychev-devochka-s-zemli.md)
-- [Скотт Чакон, Бен Штрауб — Pro Git](books/chakon-pro-git.md)
-- [Антон Чехов — Человек в футляре](books/chekhov-chelovek-v-futlyare.md)
-- [Антон Чехов — Ионыч](books/chekhov-ionych.md)
-- [Антон Чехов — Каштанка](books/chekhov-kashtanka.md)
-- [Антон Чехов — На гулянье в Сокольниках](books/chekhov-na-gulyane-v-sokolnikakh.md)
-- [Антон Чехов — Палата №6 (сборник)](books/chekhov-palata-6.md)
-- [Гэри Чепмен — Пять языков любви](books/chepmen-pyat-yazykov-lyubvi.md)
-- [Михай Чиксентмихайи — Поток. Психология оптимального переживания](books/chiksentmikhayi-potok-psikhologiya-optimalnogo-perezhivaniya.md)
-- [Корней Чуковский — Айболит](books/chukovskiy-aybolit.md)
-- [К. И. Чуковский — Краденое солнце](books/chukovskiy-kradenoe-solntse.md)
-- [Георгий Данелия — Безбилетный пассажир](books/daneliya-bezbiletnyy-passazhir.md)
-- [Лев Данилкин — Ленин. Пантократор солнечных пылинок](books/danilkin-lenin-pantokrator-solnechnykh-pylinok.md)
-- [Лев Данилкин — Юрий Гагарин](books/danilkin-yuriy-gagarin.md)
-- [Даниэль Дефо — Приключения Робинзона Крузо](books/defo-priklyucheniya-robinzona-kruzo.md)
-- [Добрынин А.Ф. — Сугубо доверительно. Посол в Вашингтоне при шести президентах США (1962-1986 гг.)](books/dobrynin-sugubo-doveritelno.md)
-- [Джон Дорр — Измеряйте самое важное. Как Google, Intel и другие компании добиваются роста с помощью OKR](books/dorr-izmeryayte-samoe-vazhnoe.md)
-- [Сергей Довлатов — Чемодан](books/dovlatov-chemodan.md)
-- [Сергей Довлатов — Иностранка](books/dovlatov-inostranka.md)
-- [Сергей Довлатов — Компромисс](books/dovlatov-kompromiss.md)
-- [Сергей Довлатов — Наши](books/dovlatov-nashi.md)
-- [Сергей Довлатов — Речь без повода… или Колонки редактора](books/dovlatov-rech-bez-povoda-ili-kolonki-redaktora.md)
-- [Сергей Довлатов — Сергей Довлатов. Избранное](books/dovlatov-sergey-dovlatov.md)
-- [Сергей Довлатов — Соло на ундервуде](books/dovlatov-solo-na-undervude.md)
-- [Сергей Довлатов — Записные книжки](books/dovlatov-zapisnye-knizhki.md)
-- [Сергей Довлатов — Заповедник](books/dovlatov-zapovednik.md)
-- [Сергей Довлатов — Зона](books/dovlatov-zona.md)
-- [Артур Конан Дойл — Пять апельсиновых зернышек](books/doyl-pyat-apelsinovykh-zernyshek.md)
-- [Артур Конан Дойл — Рассказы о Шерлоке Холмсе](books/doyl-rasskazy-o-sherloke-kholmse.md)
-- [Артур Конан Дойл — Шерлок Холмс. Все повести и рассказы о сыщике № 1](books/doyl-sherlok-kholms.md)
-- [Артур Конан Дойл — Все приключения Шерлока Холмса](books/doyl-vse-priklyucheniya-sherloka-kholmsa.md)
-- [Артур Конан Дойл — Записки о Шерлоке Холмсе](books/doyl-zapiski-o-sherloke-kholmse.md)
-- [Артур Конан Дойл — Затерянный мир](books/doyl-zateryannyy-mir.md)
-- [Денис Драгунский, Виктор Драгунский — Денискины рассказы: о том, как всё было на самом деле](books/dragunskiy-deniskiny-rasskazy.md)
-- [Марина и Сергей Дяченко — Цифровой](books/dyachenko-tsifrovoy.md)
-- [Марина и Сергей Дяченко — Vita Nostra](books/dyachenko-vita-nostra.md)
-- [Татьяна Дыбовская — Проект «Борода»](books/dybovskaya-proekt-boroda.md)
-- [Петер Экберг — Понятная философия с Петером Экбергом и Свеном Нурдквистом](books/ekberg-ponyatnaya-filosofiya-s-peterom-ekbergom-i-svenom-nurdkvistom.md)
-- [Ричард Фейнман — Вы, конечно, шутите, мистер Фейнман!](books/feynman-vy-konechno-shutite-mister-feynman.md)
-- [Леонид Филатов — Про Федота-стрельца, удалого молодца](books/filatov-pro-fedotastreltsa-udalogo-molodtsa.md)
-- [Павел Фокин — Достоевский без глянца](books/fokin-dostoevskiy-bez-glyantsa.md)
-- [Павел Фокин — Достоевский глазами современников](books/fokin-dostoevskiy-glazami-sovremennikov.md)
-- [Сара Гэй Форден — Дом Гуччи. Сенсационная история убийства, безумия, гламура и жадности](books/forden-dom-guchchi.md)
-- [Виктор Франкл — Сказать жизни «Да»: психолог в концлагере](books/frankl-skazat-zhizni-da.md)
-- [Макс Фрай — Лабиринт Мёнина](books/fray-labirint-menina.md)
-- [П. Фролов — Сила франчайзинга. Как компания РОББО построила топовую международную EdTech-франшизу](books/frolov-sila-franchayzinga.md)
-- [Эрих Фромм — Искусство любить](books/fromm-iskusstvo-lyubit.md)
-- [Аркадий Гайдар — Чук и Гек](books/gaydar-chuk-i-gek.md)
-- [Александр Генис — Довлатов и окрестности](books/genis-dovlatov-i-okrestnosti.md)
-- [Владимир Гиляровский — Москва и москвичи](books/gilyarovskiy-moskva-i-moskvichi.md)
-- [Юлия Гиппенрейтер — Введение в общую психологию](books/gippenreyter-vvedenie-v-obshchuyu-psikhologiyu.md)
-- [Николай Гоголь — Невский проспект](books/gogol-nevskiy-prospekt.md)
-- [Элияху Голдратт, Джефф Кокс — Цель. Процесс непрерывного улучшения](books/goldratt-tsel-protsess-nepreryvnogo-uluchsheniya.md)
-- [Элияху Голдратт — Цель-2. Дело не в везении](books/goldratt-tsel2-delo-ne-v-vezenii.md)
-- [Аркадий Гордин, Михаил Гордин — Пушкинский век. Панорама столичной жизни](books/gordin-pushkinskiy-vek.md)
-- [Максим Горький — Детство. На дне](books/gorkiy-detstvo-na-dne.md)
-- [Максим Горький — На дне](books/gorkiy-na-dne.md)
-- [Александр Грибоедов — Горе от ума](books/griboedov-gore-ot-uma.md)
-- [Григорий Григорьев — Ветер Радости. Три дня в лунном свете](books/grigorev-veter-radosti.md)
-- [Братья Гримм — Бременские музыканты](books/grimm-bremenskie-muzykanty.md)
-- [Грэм Грин — Тихий американец](books/grin-tikhiy-amerikanets.md)
-- [Евгений Гришковец — Асфальт](books/grishkovets-asfalt.md)
-- [Евгений Гришковец — Одновременно](books/grishkovets-odnovremenno.md)
-- [Евгений Гришковец — Планета](books/grishkovets-planeta.md)
-- [Евгений Гришковец — Планка](books/grishkovets-planka.md)
-- [Евгений Гришковец — Прощание с бумагой](books/grishkovets-proshchanie-s-bumagoy.md)
-- [Евгений Гришковец — Рассказы](books/grishkovets-rasskazy.md)
-- [Евгений Гришковец — Следы на мне](books/grishkovets-sledy-na-mne.md)
-- [Евгений Гришковец — Театр отчаяния. Отчаянный театр](books/grishkovets-teatr-otchayaniya.md)
-- [Евгений Гришковец — Узелки](books/grishkovets-uzelki.md)
-- [Евгений Гришковец — Водка как нечто большее](books/grishkovets-vodka-kak-nechto-bolshee.md)
-- [Илья Ильф, Евгений Петров — Двенадцать стульев. Золотой теленок](books/ilf-dvenadtsat-stulev.md)
-- [Илья Ильф, Евгений Петров — Золотой теленок](books/ilf-zolotoy-telenok.md)
-- [Фазиль Искандер — Сандро из Чегема](books/iskander-sandro-iz-chegema.md)
-- [Алексей Иванов — Географ глобус пропил](books/ivanov-geograf-globus-propil.md)
-- [Н.М. Карамзин — Бедная Лиза](books/karamzin-bednaya-liza.md)
-- [Дейл Карнеги — Искусство завоевывать друзей и оказывать влияние на людей, эффективно общаться и расти как личность](books/karnegi-iskusstvo-zavoevyvat-druzey-i-okazyvat-vliyanie-na-lyudey-effektivno-obshchatsya-i-rasti-kak-lichnost.md)
-- [Дейл Карнеги — Как перестать беспокоиться и начать жить](books/karnegi-kak-perestat-bespokoitsya-i-nachat-zhit.md)
-- [Анри Картье-Брессон — Решающий момент](books/kartebresson-reshayushchiy-moment.md)
-- [Скотт Келби — Цифровая фотография. Том 1](books/kelbi-tsifrovaya-fotografiya.md)
-- [Ирина Хакамада — Рестарт: Как прожить много жизней](books/khakamada-restart-kak-prozhit-mnogo-zhizney.md)
-- [Олдос Хаксли — О дивный новый мир](books/khaksli-o-divnyy-novyy-mir.md)
-- [Черстин Лундберг Хан — Миндальное сердце](books/khan-mindalnoe-serdtse.md)
-- [Густав Хэсфорд — Бледный Блупер](books/khesford-blednyy-bluper.md)
-- [Стивен Кинг — Как писать книги](books/king-kak-pisat-knigi.md)
-- [Стивен Кинг — Побег из Шоушенка](books/king-pobeg-iz-shoushenka.md)
-- [Редьярд Киплинг — Маугли](books/kipling-maugli.md)
-- [Федор Конюхов — Мои путешествия](books/konyukhov-moi-puteshestviya.md)
-- [Зенон Косидовский — Когда солнце было богом](books/kosidovskiy-kogda-solntse-bylo-bogom.md)
-- [Шарлотта Коттон — Фотография как современное искусство](books/kotton-fotografiya-kak-sovremennoe-iskusstvo.md)
-- [Стивен Р. Кови, А. Роджер Меррилл, Ребекка Р. Меррилл — Главное внимание – главным вещам](books/kovi-glavnoe-vnimanie-glavnym-veshcham.md)
-- [Стивен Р. Кови, Шон Кови — Семь навыков высокоэффективных людей](books/kovi-sem-navykov-vysokoeffektivnykh-lyudey.md)
-- [Иван Крылов, Эзоп , Жан де Лафонтен — Басни](books/krylov-basni.md)
-- [А. И. Куприн — Белый пудель. Рассказы](books/kuprin-belyy-pudel.md)
-- [Виктория Ледерман — Теория невероятностей. Книга 1](books/lederman-teoriya-neveroyatnostey-kniga-1.md)
-- [Виктория Ледерман — Теория невероятностей. Книга 2](books/lederman-teoriya-neveroyatnostey-kniga-2.md)
-- [Дмитрий Сергеевич Лихачёв — Письма о добром и прекрасном](books/likhachev-pisma-o-dobrom-i-prekrasnom.md)
-- [Астрид Линдгрен — Карлсон, который живёт на крыше, опять прилетел](books/lindgren-karlson-kotoryy-zhivet-na-kryshe-opyat-priletel.md)
-- [Астрид Линдгрен — Карлсон, который живёт на крыше, проказничает опять](books/lindgren-karlson-kotoryy-zhivet-na-kryshe-prokaznichaet-opyat.md)
-- [Астрид Линдгрен — Приключения Эмиля из Лённеберги](books/lindgren-priklyucheniya-emilya-iz-lennebergi.md)
-- [Александр Ливергант — Агата Кристи: свидетель обвинения](books/livergant-agata-kristi.md)
-- [Джек Лондон — Белый клык. Сказание о Кише](books/london-belyy-klyk.md)
-- [Джек Лондон — Люди Сороковой мили (спектакль)](books/london-lyudi-sorokovoy-mili.md)
-- [Джек Лондон — Сердца трех](books/london-serdtsa-trekh.md)
-- [Сергей Лукьяненко — Черновик](books/lukyanenko-chernovik.md)
-- [Сергей Лукьяненко — Чистовик](books/lukyanenko-chistovik.md)
-- [Сергей Лукьяненко — Лабиринт отражений](books/lukyanenko-labirint-otrazheniy.md)
-- [Сергей Лукьяненко — Новый Дозор](books/lukyanenko-novyy-dozor.md)
-- [Сергей Лукьяненко — Последний Дозор](books/lukyanenko-posledniy-dozor.md)
-- [Сергей Лукьяненко — Шестой дозор](books/lukyanenko-shestoy-dozor.md)
-- [Сергей Лукьяненко — Сумеречный Дозор](books/lukyanenko-sumerechnyy-dozor.md)
-- [Лунная пыль. Я, робот. Стальные пещеры](books/lunnaya-pyl.md)
-- [Клайв С. Льюис — Письма Баламута](books/lyuis-pisma-balamuta.md)
-- [Андрей Макаревич — Занимательная наркология](books/makarevich-zanimatelnaya-narkologiya.md)
-- [Келли Макгонигал — Сила воли. Как развить и укрепить](books/makgonigal-sila-voli.md)
-- [Максимов А. — Не молчи, или Книга для тех, кто хочет получать ответы](books/maksimov-ne-molchi-ili-kniga-dlya-tekh-kto-khochet-poluchat-otvety.md)
-- [Казарина Марина — Дорога под звездами: О чем мне поведал Маленький принц](books/marina-doroga-pod-zvezdami.md)
-- [Энтон Майрер — Однажды орел...](books/mayrer-odnazhdy-orel.md)
-- [Роман Михайлов — Ягоды](books/mikhaylov-yagody.md)
-- [Алан А. Милн, Борис Заходер — Винни-Пух и Все-Все-Все](books/miln-vinnipukh-i-vsevsevse.md)
-- [Борис Минаев — Мягкая ткань. Книга первая. Батист](books/minaev-myagkaya-tkan-kniga-pervaya-batist.md)
-- [Борис Минаев — Мягкая ткань. Книга вторая. Сукно](books/minaev-myagkaya-tkan-kniga-vtoraya-sukno.md)
-- [Анатолий Митяев — Книга будущих командиров](books/mityaev-kniga-budushchikh-komandirov.md)
-- [Владимир Набоков — Лекции по русской литературе](books/nabokov-lektsii-po-russkoy-literature.md)
-- [Николай Надеждин — Анри Картье-Брессон. "Решающий момент"](books/nadezhdin-anri-kartebresson.md)
-- [Лев Наумов — Итальянские маршруты Андрея Тарковского](books/naumov-italyanskie-marshruty-andreya-tarkovskogo.md)
-- [Юрий Никулин — Почти серьезно](books/nikulin-pochti-serezno.md)
-- [Николай Никулин — Воспоминания о войне](books/nikulin-vospominaniya-o-voyne.md)
-- [Николай Носов, Игорь Носов — Незнайка в Солнечном городе](books/nosov-neznayka-v-solnechnom-gorode.md)
-- [Николай Носов — Приключения Незнайки и его друзей. Незнайка в Солнечном городе. Незнайка на Луне](books/nosov-priklyucheniya-neznayki-i-ego-druzey.md)
-- [Николай Носов — Приключения Толи Клюквина](books/nosov-priklyucheniya-toli-klyukvina.md)
-- [Николай Носов — Витя Малеев в школе и дома](books/nosov-vitya-maleev-v-shkole-i-doma.md)
-- [Тим О'Брайен — Что они несли с собой](books/obrayen-chto-oni-nesli-s-soboy.md)
-- [Константин Образцов — Знакомьтесь, литература! От античности до Шекспира](books/obraztsov-znakomtes-literatura.md)
-- [Джордж Оруэлл — 1984](books/oruell-1984.md)
-- [Энди Паддикомб — Медитация и осознанность. 10 минут в день, которые приведут ваши мысли в порядок](books/paddikomb-meditatsiya-i-osoznannost.md)
-- [Яцек Пекара — Баллада о трех словах](books/pekara-ballada-o-trekh-slovakh.md)
-- [Виктор Пелевин — Искусство легких касаний](books/pelevin-iskusstvo-legkikh-kasaniy.md)
-- [Павел Перец — От косяка до штанги](books/perets-ot-kosyaka-do-shtangi.md)
-- [Наталья Перевезенцева — Прогулки по Петербургу с Виктором Бузиновым. 36 увлекательных путешествий по Северной столице](books/perevezentseva-progulki-po-peterburgu-s-viktorom-buzinovym.md)
-- [Джон Перкинс — Исповедь экономического убийцы](books/perkins-ispoved-ekonomicheskogo-ubiytsy.md)
-- [Bill Perkins — Ключевые идеи книги: Умри по нулям. Как получить максимум от своих денег и жизни. Билл Перкинс](books/perkins-klyuchevye-idei-knigi.md)
-- [Джон Перкинс — Новая исповедь экономического убийцы](books/perkins-novaya-ispoved-ekonomicheskogo-ubiytsy.md)
-- [Мэттью Перри — Друзья, любимые и одна большая ужасная вещь. Автобиография](books/perri-druzya-lyubimye-i-odna-bolshaya-uzhasnaya-veshch.md)
-- [Людмила Петрановская — Что делать если… 2. Продолжение полюбившейся и очень полезной книги](books/petranovskaya-chto-delat-esli-2.md)
-- [Ирина Пивоварова — Тройка с минусом](books/pivovarova-troyka-s-minusom.md)
-- [Эдгар По — Рассказы](books/po-rasskazy.md)
-- [Эдгар Аллан По — Убийство на улице Морг (сборник)](books/po-ubiystvo-na-ulitse-morg.md)
-- [Антоний Погорельский — Чёрная курица](books/pogorelskiy-chernaya-kuritsa.md)
-- [Алексей Поляринов — Почти два килограмма слов](books/polyarinov-pochti-dva-kilogramma-slov.md)
-- [Алексей Поляринов — Риф](books/polyarinov-rif.md)
-- [Алексей Поляринов — Центр тяжести](books/polyarinov-tsentr-tyazhesti.md)
-- [Захар Прилепин — Некоторые не попадут в ад](books/prilepin-nekotorye-ne-popadut-v-ad.md)
-- [Захар Прилепин — Обитель](books/prilepin-obitel.md)
-- [Захар Прилепин — Всё, что должно разрешиться. Хроника почти бесконечной войны: 2013-2021](books/prilepin-vse-chto-dolzhno-razreshitsya.md)
-- [Александр Прохоров — Русская модель управления](books/prokhorov-russkaya-model-upravleniya.md)
-- [Александр Пушкин — Капитанская дочка (повести)](books/pushkin-kapitanskaya-dochka.md)
-- [Александр Пушкин — Песнь о вещем Олеге](books/pushkin-pesn-o-veshchem-olege.md)
-- [М. И. Пыляев — Старое житье](books/pylyaev-staroe-zhite.md)
-- [Михаил Пыляев — Замечательные чудаки и оригиналы](books/pylyaev-zamechatelnye-chudaki-i-originaly.md)
-- [Марио Пьюзо — Крестный отец](books/pyuzo-krestnyy-otets.md)
-- [Александр Радищев — Путешествие из Петербурга в Москву](books/radishchev-puteshestvie-iz-peterburga-v-moskvu.md)
-- [Фаина Раневская — Фаина Раневская. "Смех сквозь слезы"](books/ranevskaya-faina-ranevskaya-smekh-skvoz-slezy.md)
-- [Фаина Раневская — Фаина Раневская](books/ranevskaya-faina-ranevskaya.md)
-- [Фаина Раневская — Меньше пафоса, господа!](books/ranevskaya-menshe-pafosa-gospoda.md)
-- [Раневская Ф.Г. — Смешно до слез. Исповедь и неизвестные афоризмы великой актрисы](books/ranevskaya-smeshno-do-slez.md)
-- [Фаина Раневская — Жизнь, рассказанная ею самой](books/ranevskaya-zhizn-rasskazannaya-eyu-samoy.md)
-- [Эрих Мария Ремарк — Чёрный обелиск](books/remark-chernyy-obelisk.md)
-- [Айн Рэнд — Источник](books/rend-istochnik.md)
-- [Екатерина Рейзбих — Больше, чем коробка. О безграничном потенциале ограниченного пространства](books/reyzbikh-bolshe-chem-korobka.md)
-- [Дженсис Робинсон — Винный эксперт за 24 часа](books/robinson-vinnyy-ekspert-za-24-chasa.md)
-- [Джоан Роулинг, Мишель Пейвер — Гарри Поттер и Принц-полукровка. Брат Волк (комплект из 2 книг)](books/rouling-garri-potter-i-printspolukrovka.md)
-- [Джоан Роулинг — Гарри Поттер и узник Азкабана](books/rouling-garri-potter-i-uznik-azkabana.md)
-- [Эльдар Рязанов — Неподведенные итоги](books/ryazanov-nepodvedennye-itogi.md)
-- [Рафаэль Сабатини — Хроника капитана Блада](books/sabatini-khronika-kapitana-blada.md)
-- [Рафаэль Сабатини — Одиссея капитана Блада](books/sabatini-odisseya-kapitana-blada.md)
-- [Рафаэль Сабатини — Приключения капитана Блада](books/sabatini-priklyucheniya-kapitana-blada.md)
-- [Рафаэль Сабатини — Удачи капитана Блада](books/sabatini-udachi-kapitana-blada.md)
-- [Михаил Салтыков-Щедрин — Премудрый пискарь](books/saltykovshchedrin-premudryy-piskar.md)
-- [Анджей Сапковский — Меч Предназначения](books/sapkovskiy-mech-prednaznacheniya.md)
-- [Александр Шаров — Смерть и воскрешение А. М. Бутова (Происшествие на Новом кладбище)](books/sharov-smert-i-voskreshenie-a.md)
-- [Дмитрий Щеглов — Фаина Раневская: "Судьба-шлюха"](books/shcheglov-faina-ranevskaya.md)
-- [Вадим Шефнер — Сестра печали](books/shefner-sestra-pechali.md)
-- [Е. Л. Шварц — Два брата](books/shvarts-dva-brata.md)
-- [Кирилл Андреевич Соловьев — Хозяин земли русской? Самодержавие и бюрократия в эпоху модерна](books/solovev-khozyain-zemli-russkoy.md)
-- [Максим Спиридонов, Вячеслав Макович — Стартап на миллиард. Пошаговое руководство по созданию диджитал-бизнеса](books/spiridonov-startap-na-milliard.md)
-- [Аркадий и Борис Стругацкие — Чародеи](books/strugatskie-charodei.md)
-- [Аркадий и Борис Стругацкие — Страна багровых туч](books/strugatskie-strana-bagrovykh-tuch.md)
-- [Аркадий и Борис Стругацкие — Жиды города Питера, или невеселые беседы при свечах](books/strugatskie-zhidy-goroda-pitera-ili-neveselye-besedy-pri-svechakh.md)
-- [митрополит Антоний Сурожский — Не могу, Господи, жить без Тебя! Книга о молитве](books/surozhskiy-ne-mogu-gospodi-zhit-bez-tebya.md)
-- [Борис Тарасов, Борис Тарасов — Блокада в моей судьбе](books/tarasov-blokada-v-moey-sudbe.md)
-- [Митрополит Тихон — "Несвятые святые" и другие рассказы](books/tikhon-nesvyatye-svyatye-i-drugie-rasskazy.md)
-- [Питер Тиль, Блейк Мастерс — От нуля к единице. Как создать стартап, который изменит будущее](books/til-ot-nulya-k-edinitse.md)
-- [Олег Тиньков — Я такой как все](books/tinkov-ya-takoy-kak-vse.md)
-- [Эмманюэль Тодд — Поражение Запада](books/todd-porazhenie-zapada.md)
-- [Лев Толстой — Алеша Горшок](books/tolstoy-alesha-gorshok.md)
-- [Лев Толстой — Исповедь](books/tolstoy-ispoved.md)
-- [Лев Толстой — La Mort d'Ivan Ilitch / Смерть Ивана Ильича](books/tolstoy-la-mort-divan-ilitch-smert-ivana-ilicha.md)
-- [Лев Толстой — Отец Сергий](books/tolstoy-otets-sergiy.md)
-- [Лев Толстой — Повести и рассказы](books/tolstoy-povesti-i-rasskazy.md)
-- [Лев Толстой — Севастопольские рассказы](books/tolstoy-sevastopolskie-rasskazy.md)
-- [Питер Цукерман, Аманда Падоан — Смертельный спуск. Трагедия на одной из самых сложных вершин мира — К2](books/tsukerman-smertelnyy-spusk.md)
-- [Марк Твен — Моя автобиография](books/tven-moya-avtobiografiya.md)
-- [Марк Твен — Приключения Гекльберри Финна](books/tven-priklyucheniya-geklberri-finna.md)
-- [Марк Твен — Приключения Тома Сойера. Приключения Гекльберри Финна. Рассказы](books/tven-priklyucheniya-toma-soyera.md)
-- [Герберт Уэллс — Человек-невидимка](books/uells-cheloveknevidimka.md)
-- [Герберт Уэллс — Машина Времени. Остров доктора Моро](books/uells-mashina-vremeni-ostrov-doktora-moro.md)
-- [Герберт Уэллс — Машина времени](books/uells-mashina-vremeni.md)
-- [Герберт Уэллс — Война миров](books/uells-voyna-mirov.md)
-- [Упрямый город. Блокада 1941–1944](books/upryamyy-gorod.md)
-- [Андрей Усачёв, Алёша Дмитриев — Как поймать мамонта. Первобытная история](books/usachev-kak-poymat-mamonta.md)
-- [Андрей Усачёв — Жили-были ёжики](books/usachev-zhilibyli-ezhiki.md)
-- [Эдуард Успенский — Дядя Федор, Пес и Кот](books/uspenskiy-dyadya-fedor-pes-i-kot.md)
-- [Эдуард Успенский — Тётя дяди Фёдора](books/uspenskiy-tetya-dyadi-fedora.md)
-- [Борис Васильев — В списках не значился](books/vasilev-v-spiskakh-ne-znachilsya.md)
-- [Петр Вайль, Александр Генис — Родная речь. Уроки изящной словесности](books/vayl-rodnaya-rech.md)
-- [Петр Вайль, Александр Генис — Русская кухня в изгнании](books/vayl-russkaya-kukhnya-v-izgnanii.md)
-- [Михаил Веллер — Легенды Арбата](books/veller-legendy-arbata.md)
-- [Михаил Веллер — Легенды Невского проспекта](books/veller-legendy-nevskogo-prospekta.md)
-- [Михаил Веллер — Приключения майора Звягина](books/veller-priklyucheniya-mayora-zvyagina.md)
-- [Жюль Верн — Дети капитана Гранта](books/vern-deti-kapitana-granta.md)
-- [Жюль Верн — Двадцать тысяч лье под водой](books/vern-dvadtsat-tysyach-le-pod-vodoy.md)
-- [Жюль Верн — Капитан Немо](books/vern-kapitan-nemo.md)
-- [Жюль Верн — Пятнадцатилетний капитан](books/vern-pyatnadtsatiletniy-kapitan.md)
-- [Жюль Верн — Таинственный остров](books/vern-tainstvennyy-ostrov.md)
-- [Людвиг Витгенштейн — Zettel. Заметки](books/vitgenshteyn-zettel-zametki.md)
-- [Евгений Водолазкин — Авиатор](books/vodolazkin-aviator.md)
-- [Евгений Водолазкин — Брисбен](books/vodolazkin-brisben.md)
-- [Евгений Водолазкин — Чагин](books/vodolazkin-chagin.md)
-- [Евгений Водолазкин — Дом и остров, или Инструмент языка](books/vodolazkin-dom-i-ostrov-ili-instrument-yazyka.md)
-- [Евгений Водолазкин — Идти бестрепетно. Между литературой и жизнью](books/vodolazkin-idti-bestrepetno.md)
-- [Евгений Водолазкин, Саша Гусов — Краткая история цивилизации в фотографиях Саши Гусова и текстах Евгения Водолазкина](books/vodolazkin-kratkaya-istoriya-tsivilizatsii-v-fotografiyakh-sashi-gusova-i-tekstakh-evgeniya-vodolazkina.md)
-- [Евгений Водолазкин — Лавр](books/vodolazkin-lavr.md)
-- [Евгений Водолазкин — Оправдание Острова](books/vodolazkin-opravdanie-ostrova.md)
-- [Евгений Водолазкин — Соловьев и Ларионов](books/vodolazkin-solovev-i-larionov.md)
-- [Евгений Водолазкин — Совсем другое время](books/vodolazkin-sovsem-drugoe-vremya.md)
-- [Александр Волков — Огненный бог Марранов](books/volkov-ognennyy-bog-marranov.md)
-- [Александр Волков — Семь подземных королей](books/volkov-sem-podzemnykh-koroley.md)
-- [Александр Волков — Тайна заброшенного замка](books/volkov-tayna-zabroshennogo-zamka.md)
-- [Александр Волков — Урфин Джюс и его деревянные солдаты](books/volkov-urfin-dzhyus-i-ego-derevyannye-soldaty.md)
-- [Александр Волков — Волшебник Изумрудного города](books/volkov-volshebnik-izumrudnogo-goroda.md)
-- [Александр Волков — Жёлтый Туман](books/volkov-zheltyy-tuman.md)
-- [Волшебные сказки Англии](books/volshebnye-skazki-anglii.md)
-- [Сергей Вялов — О чем молчит печень. Как уловить сигналы самого крупного внутреннего органа, который предпочитает оставаться в тени](books/vyalov-o-chem-molchit-pechen.md)
-- [Евгений Вышенков — Именем братвы](books/vyshenkov-imenem-bratvy.md)
-- [Я чувствую… Что? Гид по эмоциональному интеллекту в инфографике](books/ya-chuvstvuyu-chto.md)
-- [Ирвин Ялом — Дар психотерапии](books/yalom-dar-psikhoterapii.md)
-- [Ирвин Ялом — Когда Ницше плакал](books/yalom-kogda-nitsshe-plakal.md)
-- [Туве Янссон — Муми-тролль и Комета](books/yansson-mumitroll-i-kometa.md)
-- [Туве Янссон — Папа и море](books/yansson-papa-i-more.md)
-- [Туве Янссон — Шляпа волшебника](books/yansson-shlyapa-volshebnika.md)
-- [Туве Янссон — Сказки про Муми-тролля. Книга вторая](books/yansson-skazki-pro-mumitrollya.md)
-- [Туве Янссон — Волшебная зима](books/yansson-volshebnaya-zima.md)
-- [Туве Янссон — Все о муми-троллях](books/yansson-vse-o-mumitrollyakh.md)
-- [Шиманн Йорн, Вейрс Отто, Рэнд Лариса Арарипе — The Samarsky Yard. Самарский двор](books/yorn-the-samarsky-yard.md)
-- [Александр Юрьев — Стратегическая психология глобализации. Психология человеческого капитала](books/yurev-strategicheskaya-psikhologiya-globalizatsii.md)
-- [Сергей Юрский — Игра в жизнь](books/yurskiy-igra-v-zhizn.md)
-- [Д. А. Засосов, В. И. Пызин — Повседневная жизнь Петербурга на рубеже XIX - XX веков. Записки очевидцев](books/zasosov-povsednevnaya-zhizn-peterburga-na-rubezhe-xix-xx-vekov.md)
-- [Роджер Желязны — Девять принцев Амбера](books/zhelyazny-devyat-printsev-ambera.md)
-- [Михаил Зощенко — Перед восходом солнца](books/zoshchenko-pered-voskhodom-solntsa.md)
-- [Михаил Зыгарь — Империя должна умереть. История русских революций в лицах. 1900-1917](books/zygar-imperiya-dolzhna-umeret.md)
-- [Михаил Зыгарь — Вся кремлевская рать. Краткая история современной России](books/zygar-vsya-kremlevskaya-rat.md)
-///
+База знаний разделяет:
 
-/// details | Недочитанные (71)
-- [Александр Аузан — Экономика всего. Как институты определяют нашу жизнь](books/auzan-ekonomika-vsego-kak-instituty-opredelyayut-nashu-zhizn.md)
-- [Уолтер Айзексон — Стив Джобс](books/ayzekson-stiv-dzhobs.md)
-- [Павел Басинский — Горький: страсти по Максиму](books/basinskiy-gorkiy-strasti-po-maksimu.md)
-- [Андрей Битов — Жизнь в ветреную погоду](books/bitov-zhizn-v-vetrenuyu-pogodu.md)
-- [Иван Божерянов, Виктор Никольский, Михаил Пыляев — Легенды старого Петербурга](books/bozheryanov-legendy-starogo-peterburga.md)
-- [Андрей Буровский — Образы Петербурга](books/burovskiy-obrazy-peterburga.md)
-- [Николай Чернышевский — Что делать?](books/chernyshevskiy-chto-delat.md)
-- [А. Г. Достоевская — Воспоминания](books/dostoevskaya-vospominaniya.md)
-- [Фёдор Достоевский — Бедные люди](books/dostoevskiy-bednye-lyudi.md)
-- [Фёдор Достоевский — Братья Карамазовы](books/dostoevskiy-bratya-karamazovy.md)
-- [Фёдор Достоевский — Идиот](books/dostoevskiy-idiot.md)
-- [Фёдор Достоевский — Записки из Мертвого дома](books/dostoevskiy-zapiski-iz-mertvogo-doma.md)
-- [Алекс Дубас — Моменты счастья](books/dubas-momenty-schastya.md)
-- [Фрэнсин Джей — Радость малого. Как избавиться от хлама, привести себя в порядок и начать жить](books/dzhey-radost-malogo.md)
-- [Стив Джобс — Стив Джобс о бизнесе. 250 высказываний человека, изменившего мир](books/dzhobs-stiv-dzhobs-o-biznese.md)
-- [Сергей Фомин — Россия перед вторым пришествием. Пророчества русских святых](books/fomin-rossiya-pered-vtorym-prishestviem.md)
-- [Генри Форд — Моя жизнь. Мои достижения. С современными комментариями](books/ford-moya-zhizn.md)
-- [Александр Генис — Камасутра книжника](books/genis-kamasutra-knizhnika.md)
-- [Нил Гейман — Никогде](books/geyman-nikogde.md)
-- [Джон Голсуорси — Интерлюдия: Последнее лето Форсайта](books/golsuorsi-interlyudiya-poslednee-leto-forsayta.md)
-- [Джон Голсуорси — Сага о Форсайтах](books/golsuorsi-saga-o-forsaytakh.md)
-- [Джон Голсуорси — Сдаётся внаём](books/golsuorsi-sdaetsya-vnaem.md)
-- [Иван Гончаров — Обломов](books/goncharov-oblomov.md)
-- [И. А. Гончаров — Обрыв](books/goncharov-obryv.md)
-- [Максим Горький — Самара во всех отношениях](books/gorkiy-samara-vo-vsekh-otnosheniyakh.md)
-- [Иммануил Кант — Критика практического разума](books/kant-kritika-prakticheskogo-razuma.md)
-- [Сёрен Кьеркегор — Афоризмы эстетика](books/kerkegor-aforizmy-estetika.md)
-- [Сёрен Кьеркегор — Или-или](books/kerkegor-iliili.md)
-- [Сёрен Кьеркегор — Наслаждение и долг](books/kerkegor-naslazhdenie-i-dolg.md)
-- [Сьюзан Кейн — Интроверты. Как использовать особенности своего характера](books/keyn-introverty-kak-ispolzovat-osobennosti-svoego-kharaktera.md)
-- [Ирина Хакамада — В предвкушении себя. От имиджа к стилю](books/khakamada-v-predvkushenii-sebya.md)
-- [Юваль Ной Харари — Sapiens. Краткая история человечества Харари Юваль Ной](books/kharari-sapiens-kratkaya-istoriya-chelovechestva-kharari-yuval-noy.md)
-- [Эрнест Хемингуэй — Райский сад. Рассказы](books/kheminguey-rayskiy-sad.md)
-- [Настасья Хрущёва — Метамодерн в музыке и вокруг нее](books/khrushcheva-metamodern-v-muzyke-i-vokrug-nee.md)
-- [Чан Ким, Рене Моборн — Стратегия голубого океана. Как найти или создать рынок, свободный от других игроков](books/kim-strategiya-golubogo-okeana.md)
-- [Василий Ключевский — Петр Великий](books/klyuchevskiy-petr-velikiy.md)
-- [Владислав Крапивин — Голубятня на жёлтой поляне](books/krapivin-golubyatnya-na-zheltoy-polyane.md)
-- [Иоанн Крестьянкин, архимадрит — Опыт построения исповеди](books/krestyankin-opyt-postroeniya-ispovedi.md)
-- [Джидду Кришнамурти — Свобода от известного](books/krishnamurti-svoboda-ot-izvestnogo.md)
-- [Сергей Лукьяненко — Фугу в мундире](books/lukyanenko-fugu-v-mundire.md)
-- [Геральд Иванович Мацепура — Что нам делать, чтобы жить счастливо](books/matsepura-chto-nam-delat-chtoby-zhit-schastlivo.md)
-- [Харуки Мураками — О чем я говорю, когда говорю о беге](books/murakami-o-chem-ya-govoryu-kogda-govoryu-o-bege.md)
-- [Н. А. Некрасов — Кому на Руси жить хорошо](books/nekrasov-komu-na-rusi-zhit-khorosho.md)
-- [Фридрих Ницше — Так говорил Заратустра](books/nitsshe-tak-govoril-zaratustra.md)
-- [Владимир Орлов — Альтист Данилов](books/orlov-altist-danilov.md)
-- [Людмила Петрановская — Тайная опора: привязанность в жизни ребенка](books/petranovskaya-taynaya-opora.md)
-- [Райнер Мария Рильке — Письма к молодому поэту. Письма о Сезанне](books/rilke-pisma-k-molodomu-poetu.md)
-- [Арнольд Шварценеггер — Вспомнить всё. Моя невероятно правдивая история](books/shvartsenegger-vspomnit-vse.md)
-- [Василий Иванович Смирнов — Ребята Скобского дворца](books/smirnov-rebyata-skobskogo-dvortsa.md)
-- [Чарльз Стросс — Аччелерандо](books/stross-achchelerando.md)
-- [Н. Н. Суханов — Записки о революции. В 3 томах](books/sukhanov-zapiski-o-revolyutsii.md)
-- [Т.Л. Сухотина-Толстая — Воспоминания](books/sukhotinatolstaya-vospominaniya.md)
-- [Андрей Тарковский — Мартиролог](books/tarkovskiy-martirolog.md)
-- [Экхарт Толле — Сила Настоящего. Руководство к духовному пробуждению](books/tolle-sila-nastoyashchego.md)
-- [Лев Толстой — Анна Каренина](books/tolstoy-anna-karenina.md)
-- [Лев Толстой — Детство](books/tolstoy-detstvo.md)
-- [Лев Толстой — Хаджи-Мурат](books/tolstoy-khadzhimurat.md)
-- [Лев Толстой, Михаил Орлов — Лев Толстой о величии души человеческой. Путь Огня](books/tolstoy-lev-tolstoy-o-velichii-dushi-chelovecheskoy.md)
-- [Лев Толстой — Мысли на каждый день](books/tolstoy-mysli-na-kazhdyy-den.md)
-- [Лев Толстой — Так что же нам делать?](books/tolstoy-tak-chto-zhe-nam-delat.md)
-- [Лев Толстой — В чем моя вера?](books/tolstoy-v-chem-moya-vera.md)
-- [Лев Толстой — Война и мир](books/tolstoy-voyna-i-mir.md)
-- [Лев Толстой — Все лучшие сказки и рассказы](books/tolstoy-vse-luchshie-skazki-i-rasskazy.md)
-- [Лев Толстой — За что?](books/tolstoy-za-chto.md)
-- [Иван Тургенев — Отцы и дети](books/turgenev-ottsy-i-deti.md)
-- [Кен Уилбер — Краткая история всего](books/uilber-kratkaya-istoriya-vsego.md)
-- [Нил Доналд Уолш — Беседы с Богом. Необычный диалог. Книга 1](books/uolsh-besedy-s-bogom.md)
-- [Петр Вайль — Гений места](books/vayl-geniy-mesta.md)
-- [Олег Волков — Погружение во тьму](books/volkov-pogruzhenie-vo-tmu.md)
-- [Евгений Замятин — Мы](books/zamyatin-my.md)
-- [Андрей Жвалевский, Евгения Пастернак — Время всегда хорошее](books/zhvalevskiy-vremya-vsegda-khoroshee.md)
-///
+> **Источники → Канон → Гипотезы → Эмпирика → Диагностика → Техники.**
+
+Это не иерархия ценности, а порядок производства знания. Первичный материал фиксирует, что было сказано и в каких обстоятельствах. Канон содержит текущую формализацию модели. Гипотезы, эмпирика, диагностика и техники надстраиваются над каноном и не заменяют его.
+
+**Определение.** **Источник** — первичный материал: курс, блог, транскрипты встреч, реконструкции, исторические заметки, внешние публикации.
+
+**Определение.** **Канон** — совокупность заметок, содержащих текущую формализацию HOS с явной маркировкой статуса отдельных утверждений.
+
+## Статусы утверждений {#p3_references_statuses}
+
+Каждая формулировка в базе маркируется. В тексте используются четыре основных статуса.
+
+- **Определение** — значение сущности или термина внутри HOS. Не утверждение о мире, а соглашение о словоупотреблении.
+- **Утверждённое положение HOS** — принятое положение текущей модели. Оно обязательно для согласованного изложения, но не является внешне доказанным фактом.
+- **Рабочая гипотеза** — предполагаемая конструкция, которую ещё можно изменить. Гипотеза не является критерием диагностики автоматически.
+- **Открытый вопрос** — вопрос, на который текущая модель ответа не даёт.
+
+Отдельно различается **эмпирическое утверждение** — утверждение о реальности, требующее внешней проверки или данных. Такой статус не повышает и не понижает архитектурный статус положения: он указывает, что вопрос решается не внутри модели, а исследованием.
+
+Практическое следствие: сила утверждения определяется его маркировкой, а не уверенностью тона. Одинаково сформулированные фразы могут иметь разный статус в разных заметках, и это не ошибка, а отражение различной степени проработки.
+
+## Карта репозитория {#p3_references_repo_map}
+
+| Раздел | Содержание | Правило обращения |
+|---|---|---|
+| 00 — Индекс | Навигация по базе, карта канона, статусы, приоритеты разработки | Точка входа; не источник утверждений |
+| 01 — Канон | Базовая архитектура модели | Основной слой формализации |
+| 02 — Линии | Семь линий и их метанавыки | Детализация канона по линиям |
+| 03 — Диагностика | Измерение ИУТ и СУТ, тесты | Инструментальный слой |
+| 04 — Гипотезы | Реестр гипотез и проектные документы сервисов | Слой проверяемых предположений |
+| 05 — Эмпирика | Научные проверки и кейсы | Слой внешней проверки |
+| 06 — Источники | Первичные материалы, реконструкции, аудит | Не канон |
+| 07 — Техники | Классы техник и карточки практик | Технологический слой |
+| 07 — Экспорт | Портативный набор для внешнего применения | Производный материал |
+| 90 — Источники | Архивная независимая реконструкция | Не канон |
+| 99 — Архив | Устаревшие снимки спецификации | Только история решений |
+
+## 00 — Индекс {#p3_references_sec_00}
+
+Навигационный файл задаёт назначение базы, перечень статусов, карту канона, перечень линий, диагностику, технологии, курс HOS Intro, рабочие разделы и текущий приоритет разработки.
+
+Приоритет разработки в индексе сформулирован как последовательность: формализация общей модели развития и механики кризисов; проверка системных новообразований и условий переходов; уточнение сенситивных периодов и роли развивающих ситуаций; возврат к техникам формирования метанавыков; отказ от преждевременной программной реализации.
+
+Рядом лежат два служебных документа миграции: аудит миграции и закрытие перехода от legacy-материалов к текущей базе. Они фиксируют историю переезда, а не содержание модели.
+
+## 01 — Канон {#p3_references_sec_01}
+
+Основной слой: целевая функция, метамодель развития, архитектура уровней, модель развития и кризисов, семь линий, метанавыки, голографичность, ИНЬ-ЯН, взаимодействие СУТ и ИУТ, жизненные силы, игра, поток, перманентные практики, привычка и автоматизация поведения, состояние человека и жизненный контекст, стресс и дистресс, восприятие и интерпретация, глоссарий.
+
+Правило навигации внутри раздела: имя файла совпадает с именем понятия. Поэтому поиск по понятию начинается с имени заметки, а не с полнотекстового поиска.
+
+Отдельно выделяется **Глоссарий** — единая точка входа для терминов. Если термин используется в нескольких заметках, его базовое значение следует брать из глоссария, а специфику — из заметки, посвящённой соответствующей конструкции.
+
+## 02 — Линии {#p3_references_sec_02}
+
+Раздел разложен по буквам линий: физическая, коммуникационно-социальная, реализационно-достиженческая, эмоциональная, познавательно-творческая, целостности и воли, духовная.
+
+Внутри каталога линии лежит заметка самой линии и заметки метанавыков с номерами: `F1…F7`, `К1…`, `Р1…`, `Т1…`, `Э1…`. Заметки метанавыков содержат описание функции, полюсов ИНЬ-ЯН и уровневой сложности.
+
+Не все линии проработаны одинаково: у линии целостности и воли и у духовной линии отдельные заметки метанавыков отсутствуют, есть только заметка линии. Содержательная формализация духовной линии в каноне прямо отложена.
+
+## 03 — Диагностика {#p3_references_sec_03}
+
+Инструментальный слой: измерение ИУТ, экспресс-оценка ИУТ, журнал изменений ИУТ, модель и измерение СУТ, экспресс-тест уровня развития, субъектность и дополнительные признаки развития, уточнения интерпретации тестов.
+
+Правило: диагностическая заметка описывает процедуру и ограничения интерпретации, но не создаёт новых положений модели. Показатель, полученный инструментом, не тождественен конструкции, которую инструмент оценивает.
+
+## 04 — Гипотезы {#p3_references_sec_04}
+
+Ядро раздела — **Реестр гипотез** с кодами: метанавыки, голографичность, полнота семи линий, коммитмент, уровни, возрастная динамика, СУТ, связь ИУТ с долгосрочным СУТ.
+
+Правило реестра: гипотеза из него не является критерием диагностики автоматически; для включения в диагностический протокол требуется отдельное решение и операционализация.
+
+Кроме реестра в разделе лежат отдельные заметки по конкретным гипотезам и проектные документы сервисов: целевое состояние, контракт единицы знания, архитектура доступа, эксперимент. Проектные документы описывают предполагаемую реализацию, а не положения модели.
+
+## 05 — Эмпирика {#p3_references_sec_05}
+
+Слой внешней проверки: научная проверка постулата о связи развития и благополучия по кризисам, продольная проверка направления причинности, реестр проверки фреймов, углублённая проверка отдельных метанавыков. Каталог кейсов содержит только описание раздела.
+
+Правило: эмпирическая заметка может понизить статус положения. Результат проверки не переписывает канон автоматически, но и не игнорируется: расхождение фиксируется как расхождение.
+
+## 06 — Источники {#p3_references_sec_06}
+
+Первичные материалы и реконструкции: описание раздела с правилом «утверждение из источника не становится каноном автоматически», реконструкция тренинга UYO и заимствований для HOS Intro, научно-конкурентный аудит, а также историко-теоретические заметки — о переходе от модели семи тел к семи линиям, о трёх основах пути и трёх разумных принципах, о семи проявлениях любви, о магических практиках, о переходе от холистического сознания к расширению круга идентификации.
+
+Правило: историко-теоретическая заметка объясняет генезис конструкции. Она не является утверждением о том, что конструкция верна.
+
+## 07 — Техники {#p3_references_sec_07}
+
+Техника — технологический объект, а не линия, уровень или метанавык. Класс техники и её мишень не совпадают: одна техника может развивать несколько метанавыков, один метанавык может развиваться разными техниками.
+
+Каталог содержит классы: фреймы, перманентные практики, решение проблем (эмоциональных и социальных), проекты, формирование метанавыков, преодоление кризисов развития, управление опытом и интерпретацией.
+
+Правило: не создавать дубликаты одной техники в разных классах из-за нескольких эффектов. Класс хранится один, связи и эффекты — отдельно.
+
+## 07 — Экспорт и 99 — Архив {#p3_references_sec_export_archive}
+
+Раздел экспорта содержит портативный набор для внешнего применения: краткое описание, стартовую инструкцию и протокол применения языковой моделью. Это производный материал, а не самостоятельный источник положений.
+
+Архив содержит устаревшие снимки спецификации и заменённые заметки. Правило прямое: архивные файлы не должны конкурировать с актуальным каноном при навигации; они хранятся для истории и трассировки решений.
+
+## 90 — Источники {#p3_references_sec_90}
+
+Раздел предназначен для архивной независимой реконструкции базы, созданной другой языковой моделью по тем же исходным материалам. Правила: реконструкция не является актуальным каноном; её назначение — поиск исходных идей, терминов, связей и указателей на первоисточники; при расхождении приоритет имеет текущий канон; содержимое сохраняется без смыслового редактирования, чтобы база оставалась независимым историческим слепком.
+
+## Как найти заметку по понятию {#p3_references_how_to_find}
+
+Порядок поиска:
+
+1. **Индекс** — проверить, есть ли понятие в карте канона, перечне линий, диагностике или технологиях.
+2. **01 — Канон** — искать заметку по имени понятия; при расхождении значений открыть глоссарий.
+3. **02 — Линии** — если понятие относится к конкретной линии, искать в каталоге этой линии по букве и номеру.
+4. **04 — Гипотезы** — если утверждение о понятии предположительное, искать код гипотезы в реестре.
+5. **03, 05, 07** — если нужен инструмент, проверка или практика, а не определение.
+
+Дополнительно действуют обозначения, по которым удобно искать: буква линии с номером метанавыка; форма `Xn@Lm` для функциональной сложности метанавыка; `Крn` для кризиса перехода; `L0–L7` для уровней; `СУТ` и `ИУТ` для характеристик состояния и развития; `K(t)` для жизненного капитала; `S(t)` и `C(t)` для описания человека и контекста.
+
+Ссылки внутри текста имеют префикс `HOS` и путь, повторяющий структуру каталогов без расширения `.md`. Поэтому адрес заметки одновременно является указанием на её место в базе.
+
+## Чем источник отличается от канона {#p3_references_source_vs_canon}
+
+Различие проводится по четырём признакам.
+
+**Предмет.** Источник фиксирует сказанное или написанное: курс, встречу, реконструкцию, чужую публикацию. Канон фиксирует текущую формализацию модели.
+
+**Обязательность.** Источник может содержать противоречия, метафоры, исторические модели и положения, от которых модель отказалась. Канон обязан маркировать статус каждой формулировки.
+
+**Приоритет при расхождении.** При расхождении источника и канона действует канон. Расхождение при этом не стирается: существенные противоречия проверяются по первичным материалам.
+
+**Следствия для истории.** Отказ от положения не означает его удаления. Исторические конструкции сохраняются как история модели. Так, ранняя запись связи состояния и развития сохраняется как историческая модель, но не как закон актуальной формализованной модели; «семь тел» сохраняются как объяснение генезиса архитектуры, но не как сущности канона.
+
+Отдельно различается **реконструкция**. Реконструкция — вывод из нескольких источников, когда точный сценарий или текст не найден. Она не является историческим фактом и не должна использоваться как доказательство происхождения.
+
+## Книги и публикации, на которые ссылается канон {#p3_references_books}
+
+Список ограничен тем, что названо в разделе источников. Публикации, известные по другим основаниям, в карту не включены.
+
+**Педагогическая линия.**
+
+- Б. Ридлер, К. Кволс-Ридлер. Understanding Yourself and Others («Пойми себя и других»); русское издание — Санкт-Петербург, 1993.
+
+**Теософская и чакральная генеалогия.**
+
+- Е. П. Блаватская. Isis Unveiled (1877); The Key to Theosophy (1889).
+- А. О. Хьюм, А. П. Синнетт. Fragments of Occult Truth (1881–1883).
+- А. П. Синнетт. Esoteric Buddhism (1883).
+- Анни Безант. The Seven Principles of Man.
+- Чарльз Ледбитер. The Chakras (1927).
+- Артур Авалон (Джон Вудрофф). The Serpent Power (1918).
+- Курт Леланд. Rainbow Body: A History of the Western Chakra System (2016); статья о западной чакральной системе в журнале Quest (2017).
+- Досс Макдэвид. Статья о теософских принципах в ранней теософской литературе, Quest (2019).
+
+**Психология близких отношений.**
+
+- Р. Стернберг. A Triangular Theory of Love (1986).
+- А. Арон и соавторы. Исследование совместных новых активностей пар (2000).
+- М. Кларк, Дж. Миллс — работы о communal relationships.
+- Х. Райс, М. Кларк, Дж. Холмс — работы о воспринимаемой отзывчивости партнёра.
+- С. Спречер, Б. Фер — исследования compassionate love.
+
+**Научный аудит: ближайшие теории.**
+
+- Р. Кеган — конструктивно-развивающая теория, переход subject-object.
+- Л. Лэйхи и соавторы — интервью subject-object.
+- Д. Лёвинджер — развитие эго.
+- С. Кук-Гройтер — теория развития эго.
+- К. Грейвз — эмерджентная циклическая модель.
+- К. Уилбер — интегральная теория, уровни и линии.
+- Дж. Бауэр, Д. МакАдамс — цели роста, нарративная идентичность, благополучие.
+- Э. Динер, Д. Канеман, OECD — субъективное благополучие.
+- К. Рифф — психологическое благополучие.
+- Р. Райан, Э. Деси — теория самодетерминации.
+- С. Хейс и коллеги — ACT, психологическая гибкость.
+- Т. Вандеруил — человеческое процветание.
+
+**Раздел 90 — Источники.** Книг не содержит: в нём размещена только архивная реконструкция базы.
+
+**Открытый вопрос.** Полные библиографические описания в базе отсутствуют: часть позиций указана фамилией и темой без выходных данных. Отдельная библиографическая карточка не составлена.
+
+## Чего в карте пока нет {#p3_references_gaps}
+
+- Раздел 90 содержит только описание: импортированные файлы реконструкции отсутствуют.
+- Описание раздела 06 упоминает подкаталоги курса, блога и встреч, которых фактически нет: содержимое раздела составляют реконструкция, аудит и историко-теоретические заметки.
+- Два раздела имеют номер 07 — техники и экспорт. Нумерация неоднозначна.
+- Описание раздела техник перечисляет шесть классов, каталог содержит седьмой — управление опытом и интерпретацией — и дополнительный каталог перманентных практик, дублирующий профильный класс.
+- У линии целостности и воли и у духовной линии нет заметок метанавыков; формализация духовной линии отложена.
+- Каталог кейсов содержит только описание раздела.
+- Версия базы в индексе и версии отдельных заметок различаются, единой схемы версионирования нет.
+
+## Открытые вопросы {#p3_references_open_questions}
+
+- **Открытый вопрос.** Возможна ли единая нумерация разделов без повторяющихся номеров.
+- **Открытый вопрос.** Нужна ли отдельная библиографическая карточка для каждой позиции, упомянутой в разделе источников.
+- **Открытый вопрос.** По какому критерию заметка получает статус канонической и может ли она его потерять без переноса в архив.
+- **Открытый вопрос.** Как фиксировать расхождения источника и канона так, чтобы они не терялись при обновлении канона.
+- **Открытый вопрос.** Как отражать в карте незавершённые разделы, чтобы отсутствие заметки не читалось как отсутствие вопроса.
+
+## Источники главы {#p3_references_chapter_sources}
+
+- [00 — Индекс HOS](https://github.com/Andreevvs/HOS/blob/main/00%20%E2%80%94%20%D0%98%D0%BD%D0%B4%D0%B5%D0%BA%D1%81%20HOS.md)
+- [06 — Источники/README](https://github.com/Andreevvs/HOS/blob/main/06%20%E2%80%94%20%D0%98%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8/README.md)
+- [06 — Источники/Научно-конкурентный аудит HOS — резюме v0.1](https://github.com/Andreevvs/HOS/blob/main/06%20%E2%80%94%20%D0%98%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8/%D0%9D%D0%B0%D1%83%D1%87%D0%BD%D0%BE-%D0%BA%D0%BE%D0%BD%D0%BA%D1%83%D1%80%D0%B5%D0%BD%D1%82%D0%BD%D1%8B%D0%B9%20%D0%B0%D1%83%D0%B4%D0%B8%D1%82%20HOS%20%E2%80%94%20%D1%80%D0%B5%D0%B7%D1%8E%D0%BC%D0%B5%20v0.1.md)
+- [90 — Источники/Legacy Knowledge Base/README](https://github.com/Andreevvs/HOS/blob/main/90%20%E2%80%94%20%D0%98%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B8%D0%BA%D0%B8/Legacy%20Knowledge%20Base/README.md)
+- [01 — Канон/Глоссарий](https://github.com/Andreevvs/HOS/blob/main/01%20%E2%80%94%20%D0%9A%D0%B0%D0%BD%D0%BE%D0%BD/%D0%93%D0%BB%D0%BE%D1%81%D1%81%D0%B0%D1%80%D0%B8%D0%B9.md)
+- [01 — Канон/Семь линий развития](https://github.com/Andreevvs/HOS/blob/main/01%20%E2%80%94%20%D0%9A%D0%B0%D0%BD%D0%BE%D0%BD/%D0%A1%D0%B5%D0%BC%D1%8C%20%D0%BB%D0%B8%D0%BD%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B7%D0%B2%D0%B8%D1%82%D0%B8%D1%8F.md)
+- [04 — Гипотезы/Реестр гипотез](https://github.com/Andreevvs/HOS/blob/main/04%20%E2%80%94%20%D0%93%D0%B8%D0%BF%D0%BE%D1%82%D0%B5%D0%B7%D1%8B/%D0%A0%D0%B5%D0%B5%D1%81%D1%82%D1%80%20%D0%B3%D0%B8%D0%BF%D0%BE%D1%82%D0%B5%D0%B7.md)
+- [07 — Техники/README](https://github.com/Andreevvs/HOS/blob/main/07%20%E2%80%94%20%D0%A2%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B8/README.md)
+- [99 — Архив/README](https://github.com/Andreevvs/HOS/blob/main/99%20%E2%80%94%20%D0%90%D1%80%D1%85%D0%B8%D0%B2/README.md)

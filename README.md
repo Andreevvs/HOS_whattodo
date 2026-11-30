@@ -1,269 +1,60 @@
-# Что мне делать? :-)
+# HOS — текст по структуре «Что мне делать?»
 
-Основная цель [нашего Текста](https://text.sharedgoals.ru/) — анализ и планирование деятельности, приносящей [радость и моменты счастья](https://text.sharedgoals.ru/p1-010-happiness#moments_of_happiness).
+Изложение канона HOS (Happiness Operating System) по логической структуре Текста «Что мне делать?»: те же части, тот же порядок глав, та же роль каждой главы в повествовании. Содержание глав берётся только из канона [`Andreevvs/HOS`](https://github.com/Andreevvs/HOS).
 
-## Shared Goals Repository Map
+Репозиторий вырос из рабочей копии Текста Сергея Полякова: структура, сборка и публикация остались от него, текст заменён изложением HOS. Оригинал — [`bongiozzo/whattodo`](https://github.com/bongiozzo/whattodo), [text.sharedgoals.ru](https://text.sharedgoals.ru).
 
-Read the repositories in this order when you need the whole system context:
+## Правила этого текста
 
-1. [shared-goals/prd](https://github.com/shared-goals/prd) — product decisions, acceptance criteria, implementation contract, history, and research.
-2. [shared-goals/instance](https://github.com/shared-goals/instance) — platform API, persistence, authentication, and backend tests.
-3. [shared-goals/skill](https://github.com/shared-goals/skill) — Hermes skill set and local client connector for agents.
-4. [shared-goals/text-forge](https://github.com/shared-goals/text-forge) — Markdown tooling, Obsidian helpers, publishing, inventory, and Hindsight projection.
-5. [bongiozzo/whattodo](https://github.com/bongiozzo/whattodo) — public WTD Markdown text and laptop operator workflow.
+- **Канон — единственный источник содержания.** При расхождении формулировок приоритет у канонической заметки; правка здесь без правки в каноне — ошибка, а не улучшение.
+- **Менять можно формулировки, не смысл.** Язык нейтрально-канонический: без первого лица, без примеров и оценок, которых нет в каноне.
+- **Статусы утверждений сохраняются:** **Определение**, **Утверждённое положение HOS**, **Рабочая гипотеза**, **Эмпирическое утверждение**, **Открытый вопрос**. Смешение статусов — главный способ испортить текст.
+- **Где канон молчит — так и написано.** В главах есть раздел «Открытый вопрос»; отсутствие утверждения не заполняется догадкой.
+- **Ссылки ведут в канон:** каждая глава заканчивается разделом «Источники главы» со ссылками на заметки `github.com/Andreevvs/HOS/blob/main/...`.
 
-This repository owns the public WTD Markdown text and the laptop operator workflow around it. The canonical component map lives in `shared-goals/prd`.
+## Структура
 
-История его появления приведена в [самом начале](https://text.sharedgoals.ru/), а описание формата и процесса, который сложился в результате, в главе [«Жизнь как Текст»](https://text.sharedgoals.ru/p2-200-text#word).
+| Часть | Главы |
+|---|---|
+| Вводная | `index.md` — что такое HOS, устройство базы, статусы, каркас модели |
+| Наблюдения | счастье · призвание · время · несчастье · страна |
+| Практика | авторы · система взглядов · школа · локальное · цифровое · абсурд · фотография · рутина · открытость · общие цели · инженерия проекта · презентация · текст и база знаний · предел |
+| ИИшная | диалог · резюме |
+| Источники | источники и карта канона |
 
-Текст создаётся в [концепции Open Source](https://text.sharedgoals.ru/p2-170-opensource) и это означает, что любой желающий может создать свою версию, взяв за основу то, что уже сделано и описано.
+Файлы — `text/*.md`, навигация — `mkdocs.yml`, сборка — `Makefile` (GNU make, text-forge, pandoc, mkdocs).
 
-Инструкция «Как запустить собственный Текст» с помощью [вспомогательной библиотеки text-forge](https://github.com/shared-goals/text-forge) приведена ниже.
-
-`text-forge` — набор скриптов, которые преобразовывают Текст в разные форматы для веб сайта и электронной книги, а также подготавливает для агентов-помощников ИИ.
-
-В локальной работе рядом с публичным Текстом может использоваться приватный файл `Compass.md`.
-`Compass.md` — это личная Obsidian-заметка пользователя Shared Goals Platform: она остаётся локальной и служит рабочим контекстом для следующих шагов и коммитов Shared Goals.
-Публичный WTD-текст помогает ИИ-агенту лучше понимать ценности и направления пользователя через `text-forge`, Hindsight и Hermes, а `Compass.md` связывает это понимание с текущими действиями.
-
-Библиотека этих программных компонентов является частью [инициативы «Shared Goals» (или «Общие Цели»)](https://text.sharedgoals.ru/p2-180-sharedgoals/#us#e_case).
-
-## Требования
-
-Для локальной сборки потребуются:
+## Требования и сборка
 
 | Инструмент | Назначение | Установка |
 |---|---|---|
-| `make` | Запуск команд сборки | macOS/Linux: встроен. Windows: сначала установите [WSL](https://learn.microsoft.com/ru-ru/windows/wsl/install) |
-| `pandoc` | Сборка EPUB | macOS: `brew install pandoc` · Linux/WSL: `apt install pandoc` |
-| `uv` | Менеджер Python-пакетов | Устанавливается автоматически через `make install` |
-
-**Windows** — стандартный путь: установить [WSL (Windows Subsystem for Linux)](https://learn.microsoft.com/ru-ru/windows/wsl/install), после чего выполнять все команды в терминале WSL — они будут работать так же, как на Linux.
-
-После установки зависимостей запустите:
+| `make` | запуск команд сборки | macOS/Linux: встроен · Windows: `winget install --id ezwinports.make` |
+| `pandoc` | сборка EPUB | macOS: `brew install pandoc` · Linux: `apt install pandoc` · Windows: `winget install JohnMacFarlane.Pandoc` |
+| `uv` | менеджер Python-пакетов | ставится через `make install` |
 
 ```bash
-make install   # установит uv и pandoc (если нужно), склонирует/обновит text-forge, затем зависимости проекта
+make install    # uv, pandoc, text-forge в ../text-forge, uv sync
+make serve      # локальный предпросмотр
+make epub       # build/whattodo_book.epub
+make site       # сайт + EPUB
+make grammar    # проверка грамматики
+make clean      # удалить артефакты сборки
 ```
 
-## Локальное размещение репозиториев
-
-По умолчанию `Makefile` в этом проекте ожидает соседние репозитории `text-forge` и `shared-goals/skill`:
-
-```text
-../text-forge
-../shared-goals-skill
-```
-
-Это задаётся переменной:
-
-```makefile
-TEXT_FORGE_DIR ?= ../text-forge
-SHARED_GOALS_SKILL_DIR ?= ../shared-goals-skill
-```
-
-Если `text-forge` расположен в другом месте, можно переопределить путь при запуске:
+На Windows рецепты Makefile — POSIX shell, поэтому make запускается с явной оболочкой:
 
 ```bash
-make summary TEXT_FORGE_DIR=/path/to/text-forge
+SHELL=/usr/bin/sh make epub
 ```
 
-Тот же паттерн используется для задачи `make ingest` (предпросмотр по умолчанию, `APPLY=yes` — реальная запись в Hindsight).
+Соседние репозитории задаются переменными `TEXT_FORGE_DIR` (по умолчанию `../text-forge`) и `SHARED_GOALS_SKILL_DIR` (`../shared-goals-skill`); `make install` клонирует или обновляет их сам.
 
-`make install` сам клонирует `text-forge` в `../text-forge` и `shared-goals/skill` в `../shared-goals-skill`, если их там ещё нет, и обновляет (`git pull --ff-only`), если они уже склонированы — так что после обновлений достаточно повторно выполнить `make install`, вручную делать `git pull` в соседних репозиториях не требуется.
+## Разметка
 
-## Инструкция создания собственного Текста
+Markdown расширен Python Markdown, PyMdown и MkDocs Material: таблицы, сноски, формулы, диаграммы. Дополнительно в `mkdocs.yml` определены смысловые блоки: `/// abstract`, `/// situation`, `/// note`, `/// quote`, `/// music`, `/// rule`, `/// define`, `/// details`, `/// caption`. В изложении HOS они не используются — статусы оформлены обычным выделением, чтобы текст читался и вне сайта.
 
-Если у Вас ещё нет учётной записи GitHub, её потребуется создать.
+## Ограничения
 
-При регистрации оставьте тип Вашей учётной записи Public и не переключайте его в Private.
-Иначе создаваемые Вами проекты будут по умолчанию закрытыми и наш Текст не получится переиспользовать.
-
-**Создать свой Текст просто**
-
-![Создать свой Текст просто](https://text.sharedgoals.ru/img/github_fork.gif)
-
-Попробуйте нажать кнопку Fork, оставив другие поля по умолчанию.
-
-Спустя пару секунд будет создан Ваш персональный, новый, независимый, но связанный с нашим и уже готовый к запуску проект.
-
-Для того, чтобы «вдохнуть жизнь» в Текст, для того, чтобы он начал автоматически публиковаться при внесении изменений, нужно сделать всего 2 действия.
-
-**Включить публикацию проекта**
-
-![Включить публикацию для проекта](https://text.sharedgoals.ru/img/github_publish.gif)
-
-В настройках проекта (Settings) зайти в раздел Pages (Страницы) и выбрать публикацию этих страниц с помощью автоматизированных процессов — «Deploy Github Actions».
-
-GitHub Actions — это такие программы (скрипты), которые автоматически запускаются каждый раз, когда возникает какое-то событие.
-Например, вносится изменение в Текст.
-
-Actions эти уже настроены, работают в нашем проекте и были скопированы в Ваш при создании Fork.
-И так как наши проекты пока ничем не отличаются — эти действия будут работать точно также и для Вашего.
-
-**Разрешить исполнение Actions**
-
-![Разрешить исполнение Actions](https://text.sharedgoals.ru/img/github_actions.gif)
-
-Чтобы вдохнуть жизнь в пока ещё неактивный Текст, выберите в верхнем меню раздел Actions и нажмите там кнопку Enable.
-
-Если Вы читаете и пишете код, то имеет смысл полюбопытствовать — оценить процесс сборки Текста и предложить улучшение — буду благодарен.
-Но этого базово не требуется — он уже работает.
-
-В принципе — всё!
-
-Все необходимые действия сделаны и дальше процесс публикации должен работать автоматически.
-
-Текст можно редактировать и сохранять прямо в браузере.
-Например, изменить первую страницу Приветствия в файле text/index.md.
-
-После изменения автоматически запускается Action, который:
-
-- [Скачает из облака и развернёт образ открытой операционной системы Linux Ubuntu](https://text.sharedgoals.ru/p2-170-opensource.md#saas),
-- Установит на неё [открытое программное обеспечение MkDocs, Pandoc](https://text.sharedgoals.ru/p2-200-text#mkdocs),
-- Обработает Ваш Текст,
-- Соберёт из него веб сайт,
-- Сверстает электронную книжку в формате EPUB,
-- И всё это опубликует в Интернет.
-
-**Автоматический процесс сборки Текста**
-
-![Автоматический процесс сборки Текста](https://text.sharedgoals.ru/img/github_build.gif)
-
-Весь этот процесс можно наблюдать в разделе Actions уже Вашего проекта.
-
-Также потребуется персонализировать несколько свойств уже Вашего проекта:
-
-**mkdocs.yml:**
-
-- [x] site_name: Поправить организацию-издателя, в моём случае — «Общие Цели», можно и оставить;
-- [x] site_url: можно изменить позже, если планируете использовать собственный домен — укажите его;
-- [x] site_author, copyright, site_description: очевидные значения;
-- [x] repo_url: ссылка на проект в github, которая получился после создания Fork;
-- [x] repo_name: что будет написано в ссылке на него;
-- [x] extra/social/link: ссылка на Вашу ленту, канал, группу или просто контакт;
-- [x] nav: Сделать свой список частей и глав в содержании или просто добавить свою главу;
-
-А дальше удалять всё лишнее (или оставить) из папки text/ru и писать свой Текст в файлах, которые оставили в оглавлении nav.
-
-Если изменение вызывает затруднение — просто оставьте как есть.
-Позже придёт понимание, и Вы сможете вернуться к этой настройке.
-
-Главное начать писать свой Текст в файлах папки text/ru.
-
-Базовый формат разметки Markdown довольно прост и получил широкое распространение.
-В нашем проекте он существенно расширен с помощью библиотек [Python Markdown](https://python-markdown.github.io), [PyMdown Extensions](https://facelessuser.github.io/pymdown-extensions/) и [других расширений MkDocs for Material](https://squidfunk.github.io/mkdocs-material/setup/extensions/).
-Тут есть поддержка таблиц, цитат, сносок, формул, диаграмм, предупреждений, примечаний и многого другого.
-Вероятно, это самый богатый ассортимент возможностей оформления Текста.
-
-Однако в процессе написания нашего Текста возникла потребность определить новые специфичные блоки — такие как ситуации из жизни, определения, музыкальные вставки.
-
-Технологическая платформа позволила определить такие типы — полный список Вы также найдёте в файле `mkdocs.yml`.
-
-Примеры блоков:
-
-```md
-/// abstract | Притча
-
-Текст примера, истории или притчи.
-
-///
-
-/// situation
-
-Ситуация из жизни.
-
-///
-
-/// note
-
-Важное дополнение, сделанное позже написания основного текста.
-
-///
-
-/// quote
-
-Текст цитаты.
-
-[Автор](https://quote.url){ .author }
-
-///
-
-```
-
-## Редактирование в Obsidian
-
-[Obsidian](https://obsidian.md) — самый известный редактор для Markdown.
-С помощью плагина [Templater](https://github.com/SilentVoid13/Templater) можно настроить быструю вставку блоков и ссылок и горячие клавиши.
-
-![Редактирование в Obsidian](https://text.sharedgoals.ru/img/obsidian.gif)
-
-**Настройка Obsidian одной командой**
-
-```bash
-make obsidian
-```
-
-Команда выполняет следующие шаги (пропуская уже выполненные):
-
-1. Скачивает актуальную версию плагина Templater в `.obsidian/plugins/templater-obsidian/`.
-2. Прописывает пути для шаблонов и скриптов:
-   - шаблоны: `obsidian/templates`
-   - скрипты: `obsidian/scripts`
-3. Добавляет Templater в список активных плагинов (`.obsidian/community-plugins.json`).
-4. Устанавливает горячие клавиши в `.obsidian/hotkeys.json` (существующие настройки не затираются, недостающие — дописываются).
-
-После запуска перезапустите Obsidian.
-
-**Горячие клавиши**
-
-| Сочетание | Действие |
-|---|---|
-| `Mod+Shift+B` | Вставить смысловой блок (`abstract`, `quote`, `situation`, `rule`, `music`, `define`, `details`) |
-| `Mod+Shift+L` | Вставить внутреннюю ссылку на заголовок из `text/` |
-| `Mod+Shift+I` | Вставить изображение |
-
-> `Mod` — это `Cmd` на macOS и `Ctrl` на Windows/Linux.
-
-Если перед вызовом команды выделен текст, он будет подставлен в поле содержимого блока по умолчанию.
-
-## Shared Goals Compass
-
-Публичный репозиторий WTD и приватный `Compass.md` работают как две Markdown-заметки одного пользователя:
-
-- WTD (`text/`) — публичный рефлексивный Текст, который публикуется и проецируется в Hindsight через `make ingest`.
-- `Compass.md` — приватная локальная заметка Obsidian для текущих задач, следующих шагов и коммитов Shared Goals.
-
-Настройте локальное подключение к Shared Goals Platform:
-
-```bash
-cp .env.example .env
-# затем отредактируйте .env под свой ноутбук и Obsidian vault
-```
-
-Минимальные переменные:
-
-```dotenv
-SHARED_GOALS_API_BASE_URL=http://localhost:8016
-SHARED_GOALS_AGENT_KEY_ID=example-agent-key
-OBSIDIAN_VAULT_PATH="/Users/example/Library/Mobile Documents/iCloud~md~obsidian/Documents/Internal"
-
-# optional: fetch or generate Logos on an always-on Hermes host
-COMPASS_LOGOS_REMOTE=hermes@host
-```
-
-После этого можно обновить приватный `Compass.md` из платформы:
-
-```bash
-make compass-update
-```
-
-Команда вызывает коннектор из `shared-goals/skill`, обновляет Shared Goals-секцию в `Compass.md`, а отмеченные выполненными пункты может предложить записать как коммиты. Создание коммитов остаётся интерактивным и требует подтверждения пользователя.
-
-`make compass-update` берёт `## Logos` из уже созданного `daily-compass-context.json`. Для удалённого Hermes-хоста настройте passwordless SSH и укажите `COMPASS_LOGOS_REMOTE=hermes@host`; команда скопирует JSON-контекст и отрендерит Logos локально.
-
-На этом всё!
-
-[![Built with Material for MkDocs](https://img.shields.io/badge/Material_for_MkDocs-526CFE?style=for-the-badge&logo=MaterialForMkDocs&logoColor=white)](https://squidfunk.github.io/mkdocs-material/)
-
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/bongiozzo/whattodo)
+- **Anchor id обязаны быть уникальны в пределах всей книги:** text-forge падает на дублях при объединении глав. Поэтому каждый якорь несёт префикс главы — `{#p1_010_target_function}`; новый якорь добавляйте только в таком виде.
+- `text/books/` и `books_curation.yml` — остаток предыдущего текста (карточки цитат). В навигацию не входят и в книгу не попадают.
+- `make ingest`, `make compass-update`, `make summary`, `make publish` относятся к контуру Shared Goals, а не к содержанию HOS; им нужны `SHARED_GOALS_*` в `.env` (см. `.env.example`).
