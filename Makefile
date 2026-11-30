@@ -397,7 +397,7 @@ publish: ## Interactive publish: optional commit, tag, push
 				echo "Tag pushed: $$NEW_TAG"; \
 				if command -v gh >/dev/null 2>&1; then \
 					gh release create "$$NEW_TAG" --title "$$NEW_TAG" --generate-notes; \
-					echo "GitHub release created: https://github.com/bongiozzo/whattodo/releases/tag/$$NEW_TAG"; \
+					echo "GitHub release created: https://github.com/Andreevvs/HOS_whattodo/releases/tag/$$NEW_TAG"; \
 				else \
 					echo "gh CLI not found; skipped GitHub release creation"; \
 				fi; \

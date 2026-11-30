@@ -27,29 +27,31 @@ nav:
     - index.md
   - 'Наблюдения':
     - p1-010-happiness.md
-    - p1-020-call.md
-    - p1-030-time.md
-    - p1-040-unhappiness.md
-    - p1-050-country.md
+    - p1-020-direction.md
+    - p1-030-state.md
+    - p1-040-resources.md
+    - p1-050-levels.md
+    - p1-060-lines.md
   - 'Практика':
-    - p2-100-authors.md
-    - p2-110-system.md
+    - p2-100-system.md
     - p2-120-school.md
-    - p2-130-local.md
-    - p2-140-digital.md
-    - p2-150-absurd.md
-    - p2-155-photo.md
-    - p2-160-routine.md
-    - p2-170-opensource.md
-    - p2-180-sharedgoals.md
-    - p2-185-programming.md
-    - p2-190-presentation.md
-    - p2-200-text.md
-    - p2-999-death.md
+    - p2-110-dialog.md
+    - p2-130-diagnostics.md
+    - p2-140-frames.md
+    - p2-150-practices.md
+    - p2-160-problems.md
+    - p2-170-projects.md
+    - p2-180-metaskills.md
+    - p2-190-crises.md
   - 'ИИшная':
-    - p2-121-dialog.md
-    - p3-summary.md
-  - p3-references.md
+    - p2-200-knowledge.md
+    - p2-210-services.md
+    - p2-220-hypotheses.md
+    - p3-020-presentation.md
+    - p3-010-summary.md
+  - 'Источники':
+    - p2-230-authors.md
+    - p3-030-references.md
 
 # ----------------------------------
 # Базовая тема оформления (Material)
@@ -170,8 +172,8 @@ plugins:
       epub_publisher: HOS
       epub_rights: "<a href=\"https://github.com/Andreevvs/HOS_whattodo\">Andreevvs/HOS_whattodo</a>"
       # Имена файлов для скачивания
-      epub_filename: "whattodo_book.epub"
-      combined_filename: "whattodo_full.md"
+      epub_filename: "hos_book.epub"
+      combined_filename: "hos_full.md"
       # Подпись к дате публикации (source-file.html)
       source_file_published_title: "Опубликовано"
 
@@ -203,22 +205,23 @@ plugins:
       exclude:
         - books/*
 
-extra:
+extra: {}
 
-  # Возможность дискуссий на страницах от Giscus
-  # Отключено: виджет был настроен на репозиторий предыдущего текста.
-  # Для включения нужны свои repo/repo_id/category_id (https://giscus.app).
-  # giscus:
-  #   repo: Andreevvs/HOS_whattodo
-  #   repo_id: <из giscus.app>
-  #   category: Announcements
-  #   category_id: <из giscus.app>
-
-  # Отображение ссылок на свой канал
-  # social:
-  #   - icon: fontawesome/brands/telegram
-  #     name: <канал>
-  #     link: <ссылка>
+# Ниже — заготовки необязательных блоков Material.
+# Возможность дискуссий на страницах от Giscus отключена: виджет был
+# настроен на репозиторий предыдущего текста. Для включения нужны свои
+# repo/repo_id/category_id (https://giscus.app) — раскомментируйте и вложите в extra.
+# giscus:
+#   repo: Andreevvs/HOS_whattodo
+#   repo_id: <из giscus.app>
+#   category: Announcements
+#   category_id: <из giscus.app>
+#
+# Ссылки на свой канал:
+# social:
+#   - icon: fontawesome/brands/telegram
+#     name: <канал>
+#     link: <ссылка>
 
   # # Аналитика посещаемости сайта
   # # Заменить на свою или закомментировать
