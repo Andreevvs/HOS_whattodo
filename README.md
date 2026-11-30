@@ -56,5 +56,4 @@ Markdown расширен Python Markdown, PyMdown и MkDocs Material: табл�
 ## Ограничения
 
 - **Anchor id обязаны быть уникальны в пределах всей книги:** text-forge падает на дублях при объединении глав. Поэтому каждый якорь несёт префикс главы — `{#p1_010_target_function}`; новый якорь добавляйте только в таком виде.
-- `text/books/` и `books_curation.yml` — остаток предыдущего текста (карточки цитат). В навигацию не входят и в книгу не попадают.
 - `make ingest`, `make compass-update`, `make summary`, `make publish` относятся к контуру Shared Goals, а не к содержанию HOS; им нужны `SHARED_GOALS_*` в `.env` (см. `.env.example`).
