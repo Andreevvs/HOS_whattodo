@@ -3,7 +3,7 @@
 # -----------------
 site_name: 'HOS — Happiness Operating System'
 site_description: 'База знаний HOS, изложенная по логике Текста «Что мне делать?»'
-site_url: https://text.sharedgoals.ru/
+site_url: https://andreevvs.github.io/HOS_whattodo/
 site_author: HOS
 copyright: HOS, 2026
 
@@ -163,12 +163,12 @@ plugins:
       # ai_readable_base_url: "https://grok.com/?q="
       # ai_readable_prompt: "Прочитай {url} полностью и передай основную суть с вопросами для продолжения обсуждения. Отвечай по тексту, с точным цитированием, без усиления тона, домыслов и идей, которых нет в оригинале."
       # Данные для EPUB книги
-      epub_title: Что мне делать? :-)
-      epub_subtitle: Текст в концепции «Общие Цели»
-      epub_author: Сергей Поляков
-      epub_identifier: https://text.sharedgoals.ru
-      epub_publisher: Shared Goals
-      epub_rights: "<a href=\"https://text.sharedgoals.ru\">text.sharedgoals.ru</a>"
+      epub_title: HOS — текст по структуре «Что мне делать?»
+      epub_subtitle: Изложение канона Happiness Operating System
+      epub_author: HOS
+      epub_identifier: https://github.com/Andreevvs/HOS_whattodo
+      epub_publisher: HOS
+      epub_rights: "<a href=\"https://github.com/Andreevvs/HOS_whattodo\">Andreevvs/HOS_whattodo</a>"
       # Имена файлов для скачивания
       epub_filename: "whattodo_book.epub"
       combined_filename: "whattodo_full.md"
@@ -194,7 +194,7 @@ plugins:
   # Отображение авторов изменений файлов
   # Лучше закомментировать по началу
   - git-committers:
-      repository: bongiozzo/whattodo
+      repository: Andreevvs/HOS_whattodo
       branch: master
       docs_path: text/
       enabled: !ENV ["MKDOCS_GIT_COMMITTERS_ENABLED", true]
@@ -206,19 +206,19 @@ plugins:
 extra:
 
   # Возможность дискуссий на страницах от Giscus
-  # Заменить на свою или закомментировать
-  giscus:
-    repo: bongiozzo/whattodo
-    repo_id: R_kgDOKiRfkg
-    category: Announcements
-    category_id: DIC_kwDOKiRfks4CaUvR
+  # Отключено: виджет был настроен на репозиторий предыдущего текста.
+  # Для включения нужны свои repo/repo_id/category_id (https://giscus.app).
+  # giscus:
+  #   repo: Andreevvs/HOS_whattodo
+  #   repo_id: <из giscus.app>
+  #   category: Announcements
+  #   category_id: <из giscus.app>
 
   # Отображение ссылок на свой канал
-  # Заменить на свою или закомментировать
-  social:
-    - icon: fontawesome/brands/telegram
-      name: bongiozzo в Telegram
-      link: https://t.me/bongiozzo_public
+  # social:
+  #   - icon: fontawesome/brands/telegram
+  #     name: <канал>
+  #     link: <ссылка>
 
   # # Аналитика посещаемости сайта
   # # Заменить на свою или закомментировать
